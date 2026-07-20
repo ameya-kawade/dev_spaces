@@ -498,9 +498,34 @@ router.post('/from-template', authenticateJWT, async (req, res) => {
     const memory = template.memory ? (template.memory.includes('Gi') || template.memory.includes('Mi') ? template.memory : `${template.memory}Gi`) : '4Gi';
     const baseEnv = template.base_env || 'minimal-linux';
 
+    // Validate that template compute & storage plan exists in database
+    const reqCpu = String(cpu).replace(/[^0-9.]/g, '');
+    const reqMem = String(memory).replace(/[^0-9.]/g, '');
+
+    const dbPlan = await get(
+      `SELECT * FROM plans 
+       WHERE (cpu = ? OR REPLACE(REPLACE(cpu, 'vCPU', ''), ' Cores', '') = ?)
+       AND (memory = ? OR REPLACE(REPLACE(memory, 'GiB', ''), 'Gi', '') = ?)
+       LIMIT 1`,
+      [reqCpu, reqCpu, reqMem, reqMem]
+    );
+
+    if (!dbPlan) {
+      logger.warn('Template workspace creation rejected: unauthorized or non-existent compute & storage plan in template', {
+        templateId: targetTemplateId,
+        cpu,
+        memory,
+        workspaceName: name
+      });
+      return res.status(400).json({
+        success: false,
+        message: `Template compute & storage plan (CPU: ${cpu}, Memory: ${memory}) is not allowed or does not exist in the database.`
+      });
+    }
+
     const id = `ws-${Math.random().toString(36).substring(2, 9)}`;
     const persistent = 1;
-    const storageSize = '10Gi';
+    const storageSize = template.storage_size || (dbPlan.storage ? (dbPlan.storage.includes('Gi') ? dbPlan.storage : `${dbPlan.storage}Gi`) : '10Gi');
     const storageClass = '';
 
     // Insert workspace row using template configuration directly from database
