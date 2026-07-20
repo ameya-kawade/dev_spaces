@@ -1,0 +1,21 @@
+{
+  "name": "dev-spaces-backend",
+  "version": "1.0.0",
+  "description": "Express.js backend for managing user workspaces, authentication, templates, and Nix package catalogs",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "js-yaml": "^4.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.7",
+    "winston": "^3.19.0"
+  }
+}

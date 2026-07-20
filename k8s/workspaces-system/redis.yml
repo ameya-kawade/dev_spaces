@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: redis-deployment
+  labels:
+    type: redis
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      type: redis
+  template:
+    metadata:
+      name: redis
+      labels:
+        type: redis
+    spec:
+      containers:
+        - name: redis
+          image: redis:alpine
+          command: ["redis-server", "--bind", "0.0.0.0", "--protected-mode", "no", "--appendonly", "yes"]
+          ports:
+            - containerPort: 6379
+          volumeMounts:
+            - name: redis-data
+              mountPath: /data
+              readOnly: false
+      volumes:
+        - name: redis-data
+          emptyDir: {}

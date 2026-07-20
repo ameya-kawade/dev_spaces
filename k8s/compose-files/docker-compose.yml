@@ -1,0 +1,20 @@
+services:
+  nfs:
+    image: itsthenetwork/nfs-server-alpine:latest
+    restart: always
+    privileged: true
+    volumes:
+      - nfs-server:/shared
+    environment:
+      - SHARED_DIRECTORY=/shared
+      - SYNC=true
+    ports:
+      - 2049:2049
+    networks:
+      - kind
+
+volumes:
+  nfs-server:
+networks:
+  kind:
+    external: true

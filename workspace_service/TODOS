@@ -1,0 +1,8 @@
+Use the nfs client provisiner file permission security refer from docs
+https://chatgpt.com/c/6a513a48-77c8-83e8-aca6-2345d048ea9c
+https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner
+
+Logging and monitoring promeuthes and grafana
+
+idle route in proxy
+redis queue add

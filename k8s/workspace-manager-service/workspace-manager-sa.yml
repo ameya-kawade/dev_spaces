@@ -1,0 +1,44 @@
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: workspace-manager
+  # namespace: workspace-system  # Where the identity lives
+  namespace: default
+
+---
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: workspace-manager-role
+  namespace: workspaces        # Where permissions are defined
+
+rules:
+  - apiGroups: [""]
+    resources:
+      - pods
+      - services
+      - persistentvolumeclaims
+    verbs:
+      - get
+      - list
+      - create
+      - delete
+
+---
+
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: workspace-manager-binding
+  namespace: workspaces
+
+subjects:
+  - kind: ServiceAccount
+    name: workspace-manager
+    namespace: default
+
+roleRef:
+  kind: Role
+  name: workspace-manager-role
+  apiGroup: rbac.authorization.k8s.io

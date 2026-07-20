@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: router-service-configmap
+data:
+  PORT: "8080"
+  REDIS_URL: redis://redis:6379
+  DEFAULT_WORKSPACE_PORT: "3000"

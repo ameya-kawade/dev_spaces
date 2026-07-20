@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: workspace-manager-configmap
+data:
+  PORT: "3000"
+  REDIS_URL: redis://redis:6379
+  WORKSPACE_NAMESPACE: workspaces
+  WORKSPACE_IDLE_TIMEOUT_MINUTES: "20"
+  IDLE_CHECK_CRON: "*/5 * * * *"
+  SQLITE_DB_PATH: /home/node/app/workspace-manager.db

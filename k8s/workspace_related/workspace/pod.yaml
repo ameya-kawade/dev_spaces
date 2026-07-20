@@ -1,0 +1,33 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: alice-workspacepod
+  namespace: workspaces
+  labels:
+    type: workspace-alice
+
+spec:
+  containers:
+
+    - name: workspace
+      image: localhost:5000/openvscode-python-dev:latest
+      imagePullPolicy: IfNotPresent
+      ports:
+        - containerPort: 3000
+      volumeMounts:
+        - name: workspace-volume
+          mountPath: /workspace
+          readOnly: false
+
+
+    - name: proxy
+      image: localhost:5000/workspace-proxy:latest
+      imagePullPolicy: IfNotPresent
+      ports:
+        - containerPort: 8080
+
+  volumes:
+    - name: workspace-volume
+      persistentVolumeClaim:
+        claimName: workspace-pvc
+    
