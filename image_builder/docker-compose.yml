@@ -1,0 +1,77 @@
+services:
+  redis-v2:
+    image: redis:alpine
+    container_name: devspaces-redis-v2
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data_v2:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  backend-v2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: devspaces-backend-v2
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - sqlite_data_v2:/app/data
+      - ./output:/app/output
+    environment:
+      - PORT=3000
+      - REDIS_HOST=redis-v2
+      - REDIS_PORT=6379
+      - QUEUE_NAME=image-build-queue
+      - DB_PATH=/app/data/devspaces.sqlite
+      - WEBHOOK_BASE_URL=http://backend-v2:3000
+      - IMAGE_BUILDER_JWT_SECRET=devspaces-image-builder-secret-key-production-12345
+      - USER_JWT_SECRET=devspaces-user-auth-secret-key-production-67890
+      - START_WORKER=false
+    depends_on:
+      redis-v2:
+        condition: service_healthy
+
+  image-builder-v2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: devspaces-image-builder-v2
+    restart: unless-stopped
+    command: ["node", "src/worker-standalone.js"]
+    volumes:
+      - sqlite_data_v2:/app/data
+      - ./output:/app/output
+    environment:
+      - PORT=3001
+      - REDIS_HOST=redis-v2
+      - REDIS_PORT=6379
+      - QUEUE_NAME=image-build-queue
+      - WORKER_CONCURRENCY=1
+      - DB_PATH=/app/data/devspaces.sqlite
+      - WEBHOOK_BASE_URL=http://backend-v2:3000
+      - IMAGE_BUILDER_JWT_SECRET=devspaces-image-builder-secret-key-production-12345
+      - USER_JWT_SECRET=devspaces-user-auth-secret-key-production-67890
+      - REGISTRY_URL=kind-registry:5000
+    depends_on:
+      redis-v2:
+        condition: service_healthy
+      backend-v2:
+        condition: service_started
+
+volumes:
+  redis_data_v2:
+    driver: local
+  sqlite_data_v2:
+    driver: local
+
+networks:
+  default:
+    name: kind
+    external: true

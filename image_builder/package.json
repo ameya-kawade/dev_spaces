@@ -1,0 +1,31 @@
+{
+  "name": "devspaces-image-builder",
+  "version": "1.0.0",
+  "description": "Image Builder Worker for Dev Spaces backed by BullMQ, Redis, and Nix dockerTools",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "push-job": "node push-job.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "devspaces",
+    "bullmq",
+    "nix",
+    "docker",
+    "oci",
+    "image-builder"
+  ],
+  "author": "Dev Spaces Team",
+  "license": "MIT",
+  "dependencies": {
+    "bullmq": "^5.41.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.6.0",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^6.0.1"
+  }
+}
