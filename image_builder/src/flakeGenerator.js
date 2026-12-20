@@ -142,7 +142,7 @@ ${contentsFormatted}
           set -euo pipefail
           IMAGE=\$(\${pkgs.nix}/bin/nix build .#default --print-out-paths --no-link)
           echo "Loading \$IMAGE into Docker..."
-          \${\${pkgs.docker}/bin/docker} load < "\$IMAGE"
+          \${pkgs.docker}/bin/docker load < "\$IMAGE"
         '');
       };
     };

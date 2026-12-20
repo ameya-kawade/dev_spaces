@@ -1536,10 +1536,10 @@
     "semantic_hash": "8152c1bfdcdf21ea8cb9aff20879dc64"
   },
   "image_builder/src/flakeGenerator.js": {
-    "mtime": 1785057396.0162392,
-    "seen": 1794134503.3641412,
-    "ast_hash": "ab7037337c4d3bc278170ef1ad9736e9",
-    "semantic_hash": "ab7037337c4d3bc278170ef1ad9736e9"
+    "mtime": 1797772393.794348,
+    "seen": 1797772469.4806654,
+    "ast_hash": "9c39f20cc79cf0eaf0a8f73374b838e7",
+    "semantic_hash": ""
   },
   "image_builder/src/logger.js": {
     "mtime": 1784705390.7519252,
@@ -1816,5 +1816,773 @@
     "seen": 1794134503.3642735,
     "ast_hash": "8edb5fde1243dd029ee0587a46055ef6",
     "semantic_hash": "8edb5fde1243dd029ee0587a46055ef6"
+  },
+  "local-registry-with-kata.sh": {
+    "mtime": 1794136940.129015,
+    "seen": 1797772469.4807498,
+    "ast_hash": "bcb5375267abbbfe0674290c5a2fd76c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/SKILL.md": {
+    "mtime": 1788236448.995071,
+    "seen": 1797772469.480839,
+    "ast_hash": "fcde516c9c349c3bb9ca03be7ac99220",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/assets/template.html": {
+    "mtime": 1788236449.0121744,
+    "seen": 1797772469.4808407,
+    "ast_hash": "b674bc82c8bab687e30814e361719016",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/brand-marks/README.md": {
+    "mtime": 1788236449.0109456,
+    "seen": 1797772469.4808426,
+    "ast_hash": "699ee91498179c167bc3e19af79ca89c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/examples/dataflow-product-analytics.html": {
+    "mtime": 1788236449.0118737,
+    "seen": 1797772469.4808438,
+    "ast_hash": "e6810c579181b58fd02260049be131ce",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/examples/lifecycle-agent-run.html": {
+    "mtime": 1788236449.0125492,
+    "seen": 1797772469.480845,
+    "ast_hash": "7a57a1ec82d9088da4b864d462a0239a",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/examples/sequence-cache-miss-request.html": {
+    "mtime": 1788236449.0121744,
+    "seen": 1797772469.4808464,
+    "ast_hash": "0a9464da022695118f201ca7b16fe22e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/examples/web-app-rendered.html": {
+    "mtime": 1788236449.0121744,
+    "seen": 1797772469.4808478,
+    "ast_hash": "5e9faa2ff5758108d788f554ce48f526",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/examples/workflow-agent-tool-call-rendered.html": {
+    "mtime": 1788236449.0125492,
+    "seen": 1797772469.4808493,
+    "ast_hash": "12da79aa01f6dd6fe3ea78df2a4cd382",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/references/authoring-contract.md": {
+    "mtime": 1788236449.0130546,
+    "seen": 1797772469.4808505,
+    "ast_hash": "4ff06253d633d05202f36143a1a387af",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/references/brand-marks.md": {
+    "mtime": 1788236449.017744,
+    "seen": 1797772469.4808517,
+    "ast_hash": "aec8b05b6a965de90881e60dafeb545c",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/references/delivery-contract.md": {
+    "mtime": 1788236449.0131752,
+    "seen": 1797772469.4808533,
+    "ast_hash": "7f832804c817b86c2b03591a951f6dc9",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/references/viewer-runtime.md": {
+    "mtime": 1788236449.0132527,
+    "seen": 1797772469.4808545,
+    "ast_hash": "2bc168d15534b7119b99c165871c99c0",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/renderers/dataflow/README.md": {
+    "mtime": 1788236449.0333667,
+    "seen": 1797772469.4808557,
+    "ast_hash": "bbb3d5b2a172bcf0b6e9bf744a9b4397",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/renderers/lifecycle/README.md": {
+    "mtime": 1788236449.0336866,
+    "seen": 1797772469.4808571,
+    "ast_hash": "eda71d056463a4c62709b97aaae33cb8",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/renderers/sequence/README.md": {
+    "mtime": 1788236449.0354059,
+    "seen": 1797772469.4808583,
+    "ast_hash": "da6ee95bb62ddf347a82de6b1cbdffa5",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/renderers/workflow/README.md": {
+    "mtime": 1788236449.0356333,
+    "seen": 1797772469.4808598,
+    "ast_hash": "4a6ccfc21faf503a19fcbce32646a7bc",
+    "semantic_hash": ""
+  },
+  ".agents/skills/archify/schemas/README.md": {
+    "mtime": 1788236449.0133986,
+    "seen": 1797772469.480861,
+    "ast_hash": "85d9074ae8a558a5b19b19cfa70ca783",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797772308.4398568,
+    "seen": 1797772469.4808624,
+    "ast_hash": "7416cb9e2cefa2852b9cf1e2272dfa44",
+    "semantic_hash": ""
+  },
+  "TODO.md": {
+    "mtime": 1788178496.2930384,
+    "seen": 1797772469.4808638,
+    "ast_hash": "cacd31ad3dcf4e33aa78ad38cb1cc5cb",
+    "semantic_hash": ""
+  },
+  "backend/README.md": {
+    "mtime": 1784479562.8169892,
+    "seen": 1797772469.480865,
+    "ast_hash": "a5882fa6ff677e443dc93fbb38931c75",
+    "semantic_hash": ""
+  },
+  "backend/prompt.md": {
+    "mtime": 1784479901.946441,
+    "seen": 1797772469.4808667,
+    "ast_hash": "38de5fdf40ef74a21e10c682b78150f5",
+    "semantic_hash": ""
+  },
+  "docs/architecture/devspaces-architecture.html": {
+    "mtime": 1788237079.0529568,
+    "seen": 1797772469.4808679,
+    "ast_hash": "352034fb7f8ea2bd53693e859d7e4d32",
+    "semantic_hash": ""
+  },
+  "docs/architecture/devspaces-architecture.visual-check.html": {
+    "mtime": 1788237097.166645,
+    "seen": 1797772469.480869,
+    "ast_hash": "d77b6a0527202ca2af6d028999efa880",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/banner-design/SKILL.md": {
+    "mtime": 1784544134.0856965,
+    "seen": 1797772469.4808705,
+    "ast_hash": "aaf11854e0f8233bb53282699334164e",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/banner-design/references/banner-sizes-and-styles.md": {
+    "mtime": 1784544134.0956967,
+    "seen": 1797772469.480872,
+    "ast_hash": "2581cbdf098909b898471bea6adabff6",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/SKILL.md": {
+    "mtime": 1784544134.0995197,
+    "seen": 1797772469.4808736,
+    "ast_hash": "7d771c480a628d8abdd2749d1893c7ab",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/approval-checklist.md": {
+    "mtime": 1784544134.105587,
+    "seen": 1797772469.480875,
+    "ast_hash": "8cedb5a9d3ddff0d5f7d98affd1fadfc",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/asset-organization.md": {
+    "mtime": 1784544134.1006393,
+    "seen": 1797772469.4808764,
+    "ast_hash": "8c359aaccb0d5f5a9c0daed9128fd9e9",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/brand-guideline-template.md": {
+    "mtime": 1784544134.1067352,
+    "seen": 1797772469.4808779,
+    "ast_hash": "40aadbb3eb6b82efb9c933951cdfe632",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/color-palette-management.md": {
+    "mtime": 1784544134.1018217,
+    "seen": 1797772469.480879,
+    "ast_hash": "b7e3dc308cfc2e65bd94ecf85fb580e7",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/consistency-checklist.md": {
+    "mtime": 1784544134.1028242,
+    "seen": 1797772469.4808807,
+    "ast_hash": "e0be65fe750959b397a96d72ee939ebc",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/logo-usage-rules.md": {
+    "mtime": 1784544134.1023874,
+    "seen": 1797772469.480882,
+    "ast_hash": "03cb4cb2d302a9e827fceeff93b4186a",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/messaging-framework.md": {
+    "mtime": 1784544134.1059356,
+    "seen": 1797772469.4808831,
+    "ast_hash": "9390c33e1c7ddb04a39528aa5872f85f",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/typography-specifications.md": {
+    "mtime": 1784544134.1050045,
+    "seen": 1797772469.4808846,
+    "ast_hash": "bc5d6e2d497b8aa2d3110de1d8463276",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/update.md": {
+    "mtime": 1784544134.1063344,
+    "seen": 1797772469.4808857,
+    "ast_hash": "14b943f767980c2675e19008209d9eac",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/visual-identity.md": {
+    "mtime": 1784544134.1032841,
+    "seen": 1797772469.480887,
+    "ast_hash": "0ada28b9a2e03da7fe50b95f3318f4de",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/references/voice-framework.md": {
+    "mtime": 1784544134.1013367,
+    "seen": 1797772469.4808884,
+    "ast_hash": "05b79e16c373850ea5e94e0977856dbc",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/brand/templates/brand-guidelines-starter.md": {
+    "mtime": 1784544134.1662781,
+    "seen": 1797772469.4808896,
+    "ast_hash": "f7a5da16b17f9792a93270626d97a978",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/SKILL.md": {
+    "mtime": 1784544134.358737,
+    "seen": 1797772469.4808955,
+    "ast_hash": "399b2e5ffbeac0bc777882e340245be9",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/component-specs.md": {
+    "mtime": 1784544134.3711412,
+    "seen": 1797772469.4808967,
+    "ast_hash": "4b96207671408be2dac5b13c9e31f5bd",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/component-tokens.md": {
+    "mtime": 1784544134.3662603,
+    "seen": 1797772469.4808981,
+    "ast_hash": "c66d6ccb3240d4eba923891a2fdb3b58",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/primitive-tokens.md": {
+    "mtime": 1784544134.3691874,
+    "seen": 1797772469.4808993,
+    "ast_hash": "7ebd68b0dfab8c9df2f22d85a3022e09",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/semantic-tokens.md": {
+    "mtime": 1784544134.368105,
+    "seen": 1797772469.4809005,
+    "ast_hash": "c7078e566f78cb07696a158fa6746f54",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/states-and-variants.md": {
+    "mtime": 1784544134.3674526,
+    "seen": 1797772469.480902,
+    "ast_hash": "ff0c751bff96625c6780ae076ed4558d",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/tailwind-integration.md": {
+    "mtime": 1784544134.3687065,
+    "seen": 1797772469.4809031,
+    "ast_hash": "d111e6c9b42fc6c83e353be65f1e7380",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design-system/references/token-architecture.md": {
+    "mtime": 1784544134.371791,
+    "seen": 1797772469.4809043,
+    "ast_hash": "b63bc63526a343c95a7401aa17ec24fb",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/SKILL.md": {
+    "mtime": 1784544134.1811156,
+    "seen": 1797772469.480906,
+    "ast_hash": "d61b2326528cef1f0a8802c473840aa7",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/banner-sizes-and-styles.md": {
+    "mtime": 1784544134.3291605,
+    "seen": 1797772469.4809072,
+    "ast_hash": "2581cbdf098909b898471bea6adabff6",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/cip-deliverable-guide.md": {
+    "mtime": 1784544134.3079796,
+    "seen": 1797772469.4809086,
+    "ast_hash": "529d95a6ced350448cff5c2c994adaf6",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/cip-design.md": {
+    "mtime": 1784544134.3237872,
+    "seen": 1797772469.4809098,
+    "ast_hash": "0c7a987fa779a7058a26b92aba5c1e8c",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/cip-prompt-engineering.md": {
+    "mtime": 1784544134.3055336,
+    "seen": 1797772469.480911,
+    "ast_hash": "71a93064bf55486c3d3bbbfa512db516",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/cip-style-guide.md": {
+    "mtime": 1784544134.3214588,
+    "seen": 1797772469.4809124,
+    "ast_hash": "45ddddcc2633526b10d3936407a37fdb",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/design-routing.md": {
+    "mtime": 1784544134.309071,
+    "seen": 1797772469.4809136,
+    "ast_hash": "fb2836b233f4a1a538fcf515d7746d6d",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/icon-design.md": {
+    "mtime": 1784544134.3332393,
+    "seen": 1797772469.4809148,
+    "ast_hash": "629ff5002717b909f53363f5cb1cfd28",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/logo-color-psychology.md": {
+    "mtime": 1784544134.3247206,
+    "seen": 1797772469.4809163,
+    "ast_hash": "c16a5c2f71bca6dffe5be145fb8e1cb4",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/logo-design.md": {
+    "mtime": 1784544134.3070984,
+    "seen": 1797772469.4809175,
+    "ast_hash": "ddf37c8f5fb996f86e11052bbe55e2c5",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/logo-prompt-engineering.md": {
+    "mtime": 1784544134.315832,
+    "seen": 1797772469.480919,
+    "ast_hash": "f2efe3315b1b88e32e3a46f76f00e975",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/logo-style-guide.md": {
+    "mtime": 1784544134.3023653,
+    "seen": 1797772469.48092,
+    "ast_hash": "87c13758b7b6ee686d46dd1ad444a3d0",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/slides-copywriting-formulas.md": {
+    "mtime": 1784544134.2988439,
+    "seen": 1797772469.4809215,
+    "ast_hash": "cc6e52e1363e4df1bb56365444dc0f64",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/slides-create.md": {
+    "mtime": 1784544134.3256018,
+    "seen": 1797772469.4809227,
+    "ast_hash": "0c134b4ddc19a2be22f8e378e954cf29",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/slides-html-template.md": {
+    "mtime": 1784544134.3206794,
+    "seen": 1797772469.480924,
+    "ast_hash": "8240be541e1fa33ed5a1e6f3a6f56525",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/slides-layout-patterns.md": {
+    "mtime": 1784544134.327204,
+    "seen": 1797772469.4809253,
+    "ast_hash": "1fc25584d384bb44ca077016a7481109",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/slides-strategies.md": {
+    "mtime": 1784544134.3111217,
+    "seen": 1797772469.4809268,
+    "ast_hash": "1fb116496c22dc3e9ca8a44f86b219bb",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/slides.md": {
+    "mtime": 1784544134.3220577,
+    "seen": 1797772469.480928,
+    "ast_hash": "6c72659c3af2cdb7df76827cdfff8c2c",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/design/references/social-photos-design.md": {
+    "mtime": 1784544134.332065,
+    "seen": 1797772469.4809294,
+    "ast_hash": "e4df69abcf5c9d57a219b0e264b699be",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/slides/SKILL.md": {
+    "mtime": 1784544134.4066684,
+    "seen": 1797772469.4809308,
+    "ast_hash": "1d017fa64446b147cb7c84f05562520f",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/slides/references/copywriting-formulas.md": {
+    "mtime": 1784544134.4107077,
+    "seen": 1797772469.480932,
+    "ast_hash": "cc6e52e1363e4df1bb56365444dc0f64",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/slides/references/create.md": {
+    "mtime": 1784544134.412677,
+    "seen": 1797772469.4809334,
+    "ast_hash": "0c134b4ddc19a2be22f8e378e954cf29",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/slides/references/html-template.md": {
+    "mtime": 1784544134.407929,
+    "seen": 1797772469.4809349,
+    "ast_hash": "8240be541e1fa33ed5a1e6f3a6f56525",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/slides/references/layout-patterns.md": {
+    "mtime": 1784544134.4121974,
+    "seen": 1797772469.4809363,
+    "ast_hash": "1fc25584d384bb44ca077016a7481109",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/slides/references/slide-strategies.md": {
+    "mtime": 1784544134.4085557,
+    "seen": 1797772469.4809375,
+    "ast_hash": "1fb116496c22dc3e9ca8a44f86b219bb",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/LICENSE.txt": {
+    "mtime": 1784544134.4326665,
+    "seen": 1797772469.480939,
+    "ast_hash": "175792518e4ac015ab6696d16c4f607e",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/SKILL.md": {
+    "mtime": 1784544134.4247243,
+    "seen": 1797772469.4809403,
+    "ast_hash": "28a3c5ed8e63a04595cc398a355a3b63",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/canvas-design-system.md": {
+    "mtime": 1784544134.4302301,
+    "seen": 1797772469.4809415,
+    "ast_hash": "af9125f586c5909737dab10874f0c1e2",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/shadcn-accessibility.md": {
+    "mtime": 1784544134.4290242,
+    "seen": 1797772469.480943,
+    "ast_hash": "942f36327bb6ada5ce9a7f3d0e1877ce",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/shadcn-components.md": {
+    "mtime": 1784544134.4282513,
+    "seen": 1797772469.4809442,
+    "ast_hash": "e6c281ca23ac2a97aefae71f6190f915",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/shadcn-theming.md": {
+    "mtime": 1784544134.4307735,
+    "seen": 1797772469.4809453,
+    "ast_hash": "1c3f2a49a346f7e22e364f94c3b1d99c",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/tailwind-customization.md": {
+    "mtime": 1784544134.426276,
+    "seen": 1797772469.4809468,
+    "ast_hash": "214b07281279c73713262edc92cba5c4",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/tailwind-responsive.md": {
+    "mtime": 1784544134.4295695,
+    "seen": 1797772469.480948,
+    "ast_hash": "0404b2ca094826682d24226231ff2fef",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/references/tailwind-utilities.md": {
+    "mtime": 1784544134.4274733,
+    "seen": 1797772469.4809492,
+    "ast_hash": "cc42c158e59165c86fc826c83862c97e",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/scripts/requirements.txt": {
+    "mtime": 1784544134.435189,
+    "seen": 1797772469.4809506,
+    "ast_hash": "56d0657c2d53f4edf30689d0c217efbb",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-styling/scripts/tests/requirements.txt": {
+    "mtime": 1784544134.4368117,
+    "seen": 1797772469.4809518,
+    "ast_hash": "d7fb3d2ea85706944ec8609949c3a851",
+    "semantic_hash": ""
+  },
+  "frontend/.agents/skills/ui-ux-pro-max/SKILL.md": {
+    "mtime": 1784544133.9190283,
+    "seen": 1797772469.4809535,
+    "ast_hash": "75051acbe50f537be9869e9c5b647113",
+    "semantic_hash": ""
+  },
+  "frontend/README.md": {
+    "mtime": 1784094911.6580548,
+    "seen": 1797772469.4809546,
+    "ast_hash": "10495bfcc6c568eca4dab6dd5df795d3",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1784094911.6588295,
+    "seen": 1797772469.4809558,
+    "ast_hash": "33bd262affcefea92f1509cda449a19c",
+    "semantic_hash": ""
+  },
+  "image_builder/README.md": {
+    "mtime": 1784705538.8200133,
+    "seen": 1797772469.4809573,
+    "ast_hash": "41c5f8759ff44e216d5bef443bc894ed",
+    "semantic_hash": ""
+  },
+  "image_builder/docker-compose.yml": {
+    "mtime": 1785057748.4863675,
+    "seen": 1797772469.4809587,
+    "ast_hash": "4422b60b9f675a0803fe58cc4e142b20",
+    "semantic_hash": ""
+  },
+  "k8s/compose-files/docker-compose.yml": {
+    "mtime": 1783999824.7589114,
+    "seen": 1797772469.48096,
+    "ast_hash": "c634fb1b097ad7d1f7c65f5680707d16",
+    "semantic_hash": ""
+  },
+  "k8s/gateway-api/gateway.yml": {
+    "mtime": 1783953495.909186,
+    "seen": 1797772469.4809613,
+    "ast_hash": "df7a62b36711d1078a8980bd5bf1da77",
+    "semantic_hash": ""
+  },
+  "k8s/gateway-api/gatewayclass.yml": {
+    "mtime": 1783953482.9275327,
+    "seen": 1797772469.4809628,
+    "ast_hash": "b8c3edd161e0d0ee02c81e32e9d8728c",
+    "semantic_hash": ""
+  },
+  "k8s/gateway-api/httproute.yml": {
+    "mtime": 1784016526.8176177,
+    "seen": 1797772469.4809642,
+    "ast_hash": "438f90a3aa15fe165fcde1ca9bd4fe46",
+    "semantic_hash": ""
+  },
+  "k8s/gateway-api/workspace_manager_httproute.yml": {
+    "mtime": 1784016539.7898705,
+    "seen": 1797772469.4809654,
+    "ast_hash": "c8a2c44f593e691fffa72307abc9cf72",
+    "semantic_hash": ""
+  },
+  "k8s/http-routing.yaml": {
+    "mtime": 1783950025.3832235,
+    "seen": 1797772469.4809666,
+    "ast_hash": "e650dea48eb26063b300c7ff979251ba",
+    "semantic_hash": ""
+  },
+  "k8s/metallb/ipaddrpool.yaml": {
+    "mtime": 1783949709.2439027,
+    "seen": 1797772469.480968,
+    "ast_hash": "1bb5fb104725e42efe30fd75730559ff",
+    "semantic_hash": ""
+  },
+  "k8s/metallb/l2.yaml": {
+    "mtime": 1783945775.4049993,
+    "seen": 1797772469.4809694,
+    "ast_hash": "006670c405b78842dec39ed1b5c5404b",
+    "semantic_hash": ""
+  },
+  "k8s/setup-commands.md": {
+    "mtime": 1784016704.7794728,
+    "seen": 1797772469.4809709,
+    "ast_hash": "8eea66fc15cbd2c79801d8bc7176425d",
+    "semantic_hash": ""
+  },
+  "k8s/workspace-manager-service/workspace-manager-configmap.yml": {
+    "mtime": 1783856239.6440187,
+    "seen": 1797772469.480972,
+    "ast_hash": "20b1cd15cb38bbc70882ff8f19d69f92",
+    "semantic_hash": ""
+  },
+  "k8s/workspace-manager-service/workspace-manager-deployment.yml": {
+    "mtime": 1783854161.8019228,
+    "seen": 1797772469.4809732,
+    "ast_hash": "c3c3a2e392f96eb6abbb79a50de0ec9a",
+    "semantic_hash": ""
+  },
+  "k8s/workspace-manager-service/workspace-manager-sa.yml": {
+    "mtime": 1783856529.0699446,
+    "seen": 1797772469.4809747,
+    "ast_hash": "5743798402edb009819fa27dc7e916ef",
+    "semantic_hash": ""
+  },
+  "k8s/workspace-manager-service/workspace-manager-svc.yml": {
+    "mtime": 1783967660.235924,
+    "seen": 1797772469.480976,
+    "ast_hash": "465955d866ec96ee8979ccf10e4d6f7f",
+    "semantic_hash": ""
+  },
+  "k8s/workspace-manager-service/workspaces-ns.yml": {
+    "mtime": 1784003805.6403096,
+    "seen": 1797772469.4809773,
+    "ast_hash": "98418fc9d3ce4c771aafa3c328ca19ae",
+    "semantic_hash": ""
+  },
+  "k8s/workspace_related/persistent_volumes/pv.yaml": {
+    "mtime": 1783684580.4210756,
+    "seen": 1797772469.4809787,
+    "ast_hash": "de5bf704f9a74aa73f951ac646aa6cb0",
+    "semantic_hash": ""
+  },
+  "k8s/workspace_related/persistent_volumes/pvc.yml": {
+    "mtime": 1783708848.4205036,
+    "seen": 1797772469.4809797,
+    "ast_hash": "88f2e44bc9283e7a9a34c84edd9682e0",
+    "semantic_hash": ""
+  },
+  "k8s/workspace_related/workspace/pod.yaml": {
+    "mtime": 1783669649.3285253,
+    "seen": 1797772469.4809809,
+    "ast_hash": "a6b245f0e533c26d7734da4c74d2779d",
+    "semantic_hash": ""
+  },
+  "k8s/workspace_related/workspace/workspace-svc.yml": {
+    "mtime": 1783687126.0490713,
+    "seen": 1797772469.4809825,
+    "ast_hash": "64b70ba62859f0e7d3d93c37edc8c845",
+    "semantic_hash": ""
+  },
+  "k8s/workspaces-system/redis-svc.yml": {
+    "mtime": 1783680558.010564,
+    "seen": 1797772469.4809837,
+    "ast_hash": "20c951fb5b1fc8f4def1694c650e5213",
+    "semantic_hash": ""
+  },
+  "k8s/workspaces-system/redis.yml": {
+    "mtime": 1783680558.0211363,
+    "seen": 1797772469.4809852,
+    "ast_hash": "5b9f25fde1ea97c2556a3d13cddcc97b",
+    "semantic_hash": ""
+  },
+  "k8s/workspaces-system/router-service-configmap.yml": {
+    "mtime": 1783680558.0272467,
+    "seen": 1797772469.4809864,
+    "ast_hash": "22b853b32aa536bc48ea40faff908b9a",
+    "semantic_hash": ""
+  },
+  "k8s/workspaces-system/router-service-svc.yml": {
+    "mtime": 1783967514.446025,
+    "seen": 1797772469.4809878,
+    "ast_hash": "f238950e5889d35ae15f95a223d791dc",
+    "semantic_hash": ""
+  },
+  "k8s/workspaces-system/router-service.yml": {
+    "mtime": 1783680608.760788,
+    "seen": 1797772469.4809892,
+    "ast_hash": "7aeb9a9faea17023656387651bca0187",
+    "semantic_hash": ""
+  },
+  "package_populate_job/requirements.txt": {
+    "mtime": 1784443692.0749185,
+    "seen": 1797772469.4809904,
+    "ast_hash": "72e0c8d778276515b5f38014a67e3ca0",
+    "semantic_hash": ""
+  },
+  "router-service/README.md": {
+    "mtime": 1783491870.4729962,
+    "seen": 1797772469.4809918,
+    "ast_hash": "1173cbed660b900b4b62826da13fbc04",
+    "semantic_hash": ""
+  },
+  "workspace_service/README.md": {
+    "mtime": 1783709270.431469,
+    "seen": 1797772469.480993,
+    "ast_hash": "a5882fa6ff677e443dc93fbb38931c75",
+    "semantic_hash": ""
+  },
+  "workspace_service/k8s/workspace-manager.yaml": {
+    "mtime": 1783691121.8464172,
+    "seen": 1797772469.4809942,
+    "ast_hash": "167f87d9cbecbfe3eb5c3989cc4bfdd8",
+    "semantic_hash": ""
+  },
+  "workspace_service/prompt.md": {
+    "mtime": 1783690904.0790083,
+    "seen": 1797772469.4809957,
+    "ast_hash": "38de5fdf40ef74a21e10c682b78150f5",
+    "semantic_hash": ""
+  },
+  "workspace_service/templates/pod.yaml": {
+    "mtime": 1783690972.6143599,
+    "seen": 1797772469.480997,
+    "ast_hash": "a1c9362f39e068297d76b5f9a350de78",
+    "semantic_hash": ""
+  },
+  "workspace_service/templates/pvc.yml": {
+    "mtime": 1783709228.9843502,
+    "seen": 1797772469.4809988,
+    "ast_hash": "b49fd13ea113576513bfcc361502c067",
+    "semantic_hash": ""
+  },
+  "workspace_service/templates/workspace-svc.yml": {
+    "mtime": 1783690980.6644733,
+    "seen": 1797772469.481,
+    "ast_hash": "97a0d732a297b4492223fd61b171f3ac",
+    "semantic_hash": ""
+  },
+  "docs/architecture/devspaces-architecture.visual-check.1440x900.dark.png": {
+    "mtime": 1788237096.0766234,
+    "seen": 1797772469.4810011,
+    "ast_hash": "9b2f489190cec5ff9a520036ca604fb3",
+    "semantic_hash": ""
+  },
+  "docs/architecture/devspaces-architecture.visual-check.1440x900.light.png": {
+    "mtime": 1788237092.3765502,
+    "seen": 1797772469.4810026,
+    "ast_hash": "4bf0be92819a283e36f46488bc496a61",
+    "semantic_hash": ""
+  },
+  "docs/architecture/devspaces-architecture.visual-check.2048x1320.dark.png": {
+    "mtime": 1788237097.1633117,
+    "seen": 1797772469.4810038,
+    "ast_hash": "a1ccc72cb20615d8953cdcdbff078fbf",
+    "semantic_hash": ""
+  },
+  "docs/architecture/devspaces-architecture.visual-check.2048x1320.light.png": {
+    "mtime": 1788237095.0832703,
+    "seen": 1797772469.481005,
+    "ast_hash": "625a7e2cef685d41c284cad1155f12cc",
+    "semantic_hash": ""
+  },
+  "frontend/public/favicon.svg": {
+    "mtime": 1784094911.6598058,
+    "seen": 1797772469.4810064,
+    "ast_hash": "7e840862161341271697daa99a40d76b",
+    "semantic_hash": ""
+  },
+  "frontend/public/icons.svg": {
+    "mtime": 1784094911.659994,
+    "seen": 1797772469.4810078,
+    "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/hero.png": {
+    "mtime": 1784094911.6610346,
+    "seen": 1797772469.4810092,
+    "ast_hash": "aead493361b27e7510691c5d7072dfc1",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/react.svg": {
+    "mtime": 1784094911.6612363,
+    "seen": 1797772469.4810104,
+    "ast_hash": "f0402b67b6ce880f65666bb49e841696",
+    "semantic_hash": ""
+  },
+  "frontend/src/assets/vite.svg": {
+    "mtime": 1784094911.6615064,
+    "seen": 1797772469.4810116,
+    "ast_hash": "9960a24288958394ac50e57ff638b036",
+    "semantic_hash": ""
   }
 }
