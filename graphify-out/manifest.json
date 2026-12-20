@@ -1,0 +1,1820 @@
+{
+  ".agents/skills/archify/bin/archify.mjs": {
+    "mtime": 1788236449.02949,
+    "seen": 1794134503.3633773,
+    "ast_hash": "76057d8756ba7c814b5db98c3dd49030",
+    "semantic_hash": "76057d8756ba7c814b5db98c3dd49030"
+  },
+  ".agents/skills/archify/bin/open-artifact.mjs": {
+    "mtime": 1788236449.0294511,
+    "seen": 1794134503.3633847,
+    "ast_hash": "6d0d0c95d50e9c6c11002b1ba7bc1ae0",
+    "semantic_hash": "6d0d0c95d50e9c6c11002b1ba7bc1ae0"
+  },
+  ".agents/skills/archify/bin/preview.mjs": {
+    "mtime": 1788236449.0295525,
+    "seen": 1794134503.363389,
+    "ast_hash": "0c41aaf09cf3a6c6cefde4c91b0cf2e7",
+    "semantic_hash": "0c41aaf09cf3a6c6cefde4c91b0cf2e7"
+  },
+  ".agents/skills/archify/bin/visual-check.mjs": {
+    "mtime": 1788236449.02949,
+    "seen": 1794134503.363392,
+    "ast_hash": "c72f9bc5d6c88041797da3faaf0487a2",
+    "semantic_hash": "c72f9bc5d6c88041797da3faaf0487a2"
+  },
+  ".agents/skills/archify/brand-marks/catalog.json": {
+    "mtime": 1788236449.0109456,
+    "seen": 1794134503.3633947,
+    "ast_hash": "083a7d31af387969495003887753440b",
+    "semantic_hash": "083a7d31af387969495003887753440b"
+  },
+  ".agents/skills/archify/delta/architecture-delta.mjs": {
+    "mtime": 1788236449.0110762,
+    "seen": 1794134503.3633976,
+    "ast_hash": "96bd84b84b619bd127afcc2a5291dd32",
+    "semantic_hash": "96bd84b84b619bd127afcc2a5291dd32"
+  },
+  ".agents/skills/archify/examples/agent-run.lifecycle.json": {
+    "mtime": 1788236449.011757,
+    "seen": 1794134503.3634007,
+    "ast_hash": "869eb5a0148787241917bd76d17e0603",
+    "semantic_hash": "869eb5a0148787241917bd76d17e0603"
+  },
+  ".agents/skills/archify/examples/agent-tool-call.workflow.json": {
+    "mtime": 1788236449.0112026,
+    "seen": 1794134503.3634038,
+    "ast_hash": "276f3fecc729b9addd6f53ed82e8c3c0",
+    "semantic_hash": "276f3fecc729b9addd6f53ed82e8c3c0"
+  },
+  ".agents/skills/archify/examples/async-job-roundtrip.sequence.json": {
+    "mtime": 1788236449.0112813,
+    "seen": 1794134503.3634067,
+    "ast_hash": "1a5bc663413441ff488de5c0b14e0292",
+    "semantic_hash": "1a5bc663413441ff488de5c0b14e0292"
+  },
+  ".agents/skills/archify/examples/brand-aware-delivery.architecture.json": {
+    "mtime": 1788236449.0113623,
+    "seen": 1794134503.3634095,
+    "ast_hash": "16e052b809653f3a16931619a2c9ffc2",
+    "semantic_hash": "16e052b809653f3a16931619a2c9ffc2"
+  },
+  ".agents/skills/archify/examples/cache-miss-request.sequence.json": {
+    "mtime": 1788236449.0114975,
+    "seen": 1794134503.3634121,
+    "ast_hash": "888d7ddd69240e0a36c33486d920459b",
+    "semantic_hash": "888d7ddd69240e0a36c33486d920459b"
+  },
+  ".agents/skills/archify/examples/checkout-platform.base.architecture.json": {
+    "mtime": 1788236449.0114295,
+    "seen": 1794134503.3634155,
+    "ast_hash": "7b1504c86dd542d652b2155ce3f5a0c6",
+    "semantic_hash": "7b1504c86dd542d652b2155ce3f5a0c6"
+  },
+  ".agents/skills/archify/examples/checkout-platform.head.architecture.json": {
+    "mtime": 1788236449.0114975,
+    "seen": 1794134503.3634183,
+    "ast_hash": "fc1c8313df6ff3600d806dccd12e723e",
+    "semantic_hash": "fc1c8313df6ff3600d806dccd12e723e"
+  },
+  ".agents/skills/archify/examples/deployment-release.lifecycle.json": {
+    "mtime": 1788236449.0116105,
+    "seen": 1794134503.3634212,
+    "ast_hash": "040c9c97810ee9318bb0148dbede56c4",
+    "semantic_hash": "040c9c97810ee9318bb0148dbede56c4"
+  },
+  ".agents/skills/archify/examples/event-stream.dataflow.json": {
+    "mtime": 1788236449.0116868,
+    "seen": 1794134503.363424,
+    "ast_hash": "f0cc0ababaf8e0c4a693c358a65ab24f",
+    "semantic_hash": "f0cc0ababaf8e0c4a693c358a65ab24f"
+  },
+  ".agents/skills/archify/examples/incident-response.workflow.json": {
+    "mtime": 1788236449.011757,
+    "seen": 1794134503.363427,
+    "ast_hash": "453c96c111a3d66edbec9d9fcb26dd1e",
+    "semantic_hash": "453c96c111a3d66edbec9d9fcb26dd1e"
+  },
+  ".agents/skills/archify/examples/product-analytics.dataflow.json": {
+    "mtime": 1788236449.0118737,
+    "seen": 1794134503.3634295,
+    "ast_hash": "cbe74d37d12502b1c3c67c7a2d82fb4d",
+    "semantic_hash": "cbe74d37d12502b1c3c67c7a2d82fb4d"
+  },
+  ".agents/skills/archify/examples/production-deployment.architecture.json": {
+    "mtime": 1788236449.0120068,
+    "seen": 1794134503.3634324,
+    "ast_hash": "323582f1efcde99c858b92e979a804e2",
+    "semantic_hash": "323582f1efcde99c858b92e979a804e2"
+  },
+  ".agents/skills/archify/examples/release-delivery.workflow.json": {
+    "mtime": 1788236449.0120556,
+    "seen": 1794134503.3634353,
+    "ast_hash": "f48513f18f2bde7869b69d11c8a13f1d",
+    "semantic_hash": "f48513f18f2bde7869b69d11c8a13f1d"
+  },
+  ".agents/skills/archify/examples/web-app.architecture.json": {
+    "mtime": 1788236449.012483,
+    "seen": 1794134503.3634381,
+    "ast_hash": "ac3daf46ac0be20e1a5bcf0e16fb2e98",
+    "semantic_hash": "ac3daf46ac0be20e1a5bcf0e16fb2e98"
+  },
+  ".agents/skills/archify/migrations/workflow-v2.mjs": {
+    "mtime": 1788236449.0125492,
+    "seen": 1794134503.363441,
+    "ast_hash": "708f40a2be88f8f4b5291b758470d26c",
+    "semantic_hash": "708f40a2be88f8f4b5291b758470d26c"
+  },
+  ".agents/skills/archify/package.json": {
+    "mtime": 1788236448.995236,
+    "seen": 1794134503.3634436,
+    "ast_hash": "c45540ca72c91daec5fa5685ac857a7d",
+    "semantic_hash": "c45540ca72c91daec5fa5685ac857a7d"
+  },
+  ".agents/skills/archify/recipes/scenarios.mjs": {
+    "mtime": 1788236449.0228586,
+    "seen": 1794134503.3634472,
+    "ast_hash": "73b6c2be77280404f5b763dcfe8cb00e",
+    "semantic_hash": "73b6c2be77280404f5b763dcfe8cb00e"
+  },
+  ".agents/skills/archify/renderers/architecture/grid.mjs": {
+    "mtime": 1788236449.0332518,
+    "seen": 1794134503.36345,
+    "ast_hash": "1ee383ccc2fd72323bdad98189270b9d",
+    "semantic_hash": "1ee383ccc2fd72323bdad98189270b9d"
+  },
+  ".agents/skills/archify/renderers/architecture/render-architecture.mjs": {
+    "mtime": 1788236449.0334873,
+    "seen": 1794134503.363453,
+    "ast_hash": "5d67ffe86e0011ad07ab65cb945ef9a1",
+    "semantic_hash": "5d67ffe86e0011ad07ab65cb945ef9a1"
+  },
+  ".agents/skills/archify/renderers/dataflow/render-dataflow.mjs": {
+    "mtime": 1788236449.0336006,
+    "seen": 1794134503.3634558,
+    "ast_hash": "510b3336335c12d19046a68589d87c11",
+    "semantic_hash": "510b3336335c12d19046a68589d87c11"
+  },
+  ".agents/skills/archify/renderers/lifecycle/render-lifecycle.mjs": {
+    "mtime": 1788236449.03376,
+    "seen": 1794134503.3634586,
+    "ast_hash": "817cfbec42c855a7baed8c2a2e35098f",
+    "semantic_hash": "817cfbec42c855a7baed8c2a2e35098f"
+  },
+  ".agents/skills/archify/renderers/sequence/render-sequence.mjs": {
+    "mtime": 1788236449.0338442,
+    "seen": 1794134503.3634615,
+    "ast_hash": "7ac72e55c5c6225d90e35433eae7f1a1",
+    "semantic_hash": "7ac72e55c5c6225d90e35433eae7f1a1"
+  },
+  ".agents/skills/archify/renderers/shared/brand-marks.mjs": {
+    "mtime": 1788236449.034017,
+    "seen": 1794134503.363464,
+    "ast_hash": "c527536979d6106d735c3cb489a61117",
+    "semantic_hash": "c527536979d6106d735c3cb489a61117"
+  },
+  ".agents/skills/archify/renderers/shared/cli.mjs": {
+    "mtime": 1788236449.034118,
+    "seen": 1794134503.363467,
+    "ast_hash": "7a590dbc950513b5edb62b98988cbf69",
+    "semantic_hash": "7a590dbc950513b5edb62b98988cbf69"
+  },
+  ".agents/skills/archify/renderers/shared/desktop-readability.mjs": {
+    "mtime": 1788236449.034191,
+    "seen": 1794134503.36347,
+    "ast_hash": "6fde6b95a303020a79296ca89b383592",
+    "semantic_hash": "6fde6b95a303020a79296ca89b383592"
+  },
+  ".agents/skills/archify/renderers/shared/diagnostics.mjs": {
+    "mtime": 1788236449.0342555,
+    "seen": 1794134503.363473,
+    "ast_hash": "73fe5c49ef9530f7513ef40ea7d71bdb",
+    "semantic_hash": "73fe5c49ef9530f7513ef40ea7d71bdb"
+  },
+  ".agents/skills/archify/renderers/shared/engineering-profiles.mjs": {
+    "mtime": 1788236449.0343297,
+    "seen": 1794134503.3634758,
+    "ast_hash": "05a81c043ea97a912be0378a39776d8a",
+    "semantic_hash": "05a81c043ea97a912be0378a39776d8a"
+  },
+  ".agents/skills/archify/renderers/shared/generated-brand-marks.mjs": {
+    "mtime": 1788236449.034399,
+    "seen": 1794134503.3634784,
+    "ast_hash": "98c8686a9cc08e7b09b4a54f6cf4997a",
+    "semantic_hash": "98c8686a9cc08e7b09b4a54f6cf4997a"
+  },
+  ".agents/skills/archify/renderers/shared/generated-validators.mjs": {
+    "mtime": 1788236449.0360796,
+    "seen": 1794134503.3634813,
+    "ast_hash": "119d9683bc170a7d20a6de50fa4b6dad",
+    "semantic_hash": "119d9683bc170a7d20a6de50fa4b6dad"
+  },
+  ".agents/skills/archify/renderers/shared/geometry.mjs": {
+    "mtime": 1788236449.0347202,
+    "seen": 1794134503.3634841,
+    "ast_hash": "1a3f7a1bd5511457ef61462cbd9186c0",
+    "semantic_hash": "1a3f7a1bd5511457ef61462cbd9186c0"
+  },
+  ".agents/skills/archify/renderers/shared/i18n.mjs": {
+    "mtime": 1788236449.03502,
+    "seen": 1794134503.363487,
+    "ast_hash": "c399b3bc7e42bdc9e9398ab234f53563",
+    "semantic_hash": "c399b3bc7e42bdc9e9398ab234f53563"
+  },
+  ".agents/skills/archify/renderers/shared/layout-report.mjs": {
+    "mtime": 1788236449.0349483,
+    "seen": 1794134503.3634899,
+    "ast_hash": "8edbe80bc1e1668a40207c0a4fb85cba",
+    "semantic_hash": "8edbe80bc1e1668a40207c0a4fb85cba"
+  },
+  ".agents/skills/archify/renderers/shared/legend.mjs": {
+    "mtime": 1788236449.0351589,
+    "seen": 1794134503.363493,
+    "ast_hash": "8892f8577280cf1b98902df5df0dc365",
+    "semantic_hash": "8892f8577280cf1b98902df5df0dc365"
+  },
+  ".agents/skills/archify/renderers/shared/output-path.mjs": {
+    "mtime": 1788236449.03525,
+    "seen": 1794134503.3634958,
+    "ast_hash": "30876129b2ec622e9fc04318af6585af",
+    "semantic_hash": "30876129b2ec622e9fc04318af6585af"
+  },
+  ".agents/skills/archify/renderers/shared/repository-evidence.mjs": {
+    "mtime": 1788236449.03525,
+    "seen": 1794134503.363499,
+    "ast_hash": "696649a805f7d201b37481a8591f854a",
+    "semantic_hash": "696649a805f7d201b37481a8591f854a"
+  },
+  ".agents/skills/archify/renderers/shared/text-fit.mjs": {
+    "mtime": 1788236449.0354059,
+    "seen": 1794134503.3635018,
+    "ast_hash": "670bbfaa557cc1105c8b75afcfae0799",
+    "semantic_hash": "670bbfaa557cc1105c8b75afcfae0799"
+  },
+  ".agents/skills/archify/renderers/shared/utils.mjs": {
+    "mtime": 1788236449.0354059,
+    "seen": 1794134503.363505,
+    "ast_hash": "8e82adeb2b39e72b9bcd122ea5688d7f",
+    "semantic_hash": "8e82adeb2b39e72b9bcd122ea5688d7f"
+  },
+  ".agents/skills/archify/renderers/shared/validator.mjs": {
+    "mtime": 1788236449.0356333,
+    "seen": 1794134503.3635201,
+    "ast_hash": "7321120cbbb8547dca7288a66c3a0ac0",
+    "semantic_hash": "7321120cbbb8547dca7288a66c3a0ac0"
+  },
+  ".agents/skills/archify/renderers/workflow/render-workflow.mjs": {
+    "mtime": 1788236449.035948,
+    "seen": 1794134503.3635247,
+    "ast_hash": "ace6214e25c0e1891d03c82539bf66a2",
+    "semantic_hash": "ace6214e25c0e1891d03c82539bf66a2"
+  },
+  ".agents/skills/archify/renderers/workflow/workflow-compiler.mjs": {
+    "mtime": 1788236449.0357082,
+    "seen": 1794134503.3635287,
+    "ast_hash": "6b01751fcd3e7a04bb40a3fe792868c7",
+    "semantic_hash": "6b01751fcd3e7a04bb40a3fe792868c7"
+  },
+  ".agents/skills/archify/renderers/workflow/workflow-migration-geometry.mjs": {
+    "mtime": 1788236449.0357935,
+    "seen": 1794134503.3635373,
+    "ast_hash": "11859aa7815dc3a28aaf32733ce6b80a",
+    "semantic_hash": "11859aa7815dc3a28aaf32733ce6b80a"
+  },
+  ".agents/skills/archify/schemas/architecture.schema.json": {
+    "mtime": 1788236449.014849,
+    "seen": 1794134503.3635402,
+    "ast_hash": "11c73ff3e330733b3f98eb10ecceed6b",
+    "semantic_hash": "11c73ff3e330733b3f98eb10ecceed6b"
+  },
+  ".agents/skills/archify/schemas/common.schema.json": {
+    "mtime": 1788236449.02251,
+    "seen": 1794134503.363543,
+    "ast_hash": "63770b7853cf1cb6cf11c3e8eefaa770",
+    "semantic_hash": "63770b7853cf1cb6cf11c3e8eefaa770"
+  },
+  ".agents/skills/archify/schemas/dataflow.schema.json": {
+    "mtime": 1788236449.0226276,
+    "seen": 1794134503.363546,
+    "ast_hash": "5b4deaf9459d331665befd98bca4f900",
+    "semantic_hash": "5b4deaf9459d331665befd98bca4f900"
+  },
+  ".agents/skills/archify/schemas/lifecycle.schema.json": {
+    "mtime": 1788236449.0226057,
+    "seen": 1794134503.3635488,
+    "ast_hash": "1e5ced513d9285cb586682b7b058ad24",
+    "semantic_hash": "1e5ced513d9285cb586682b7b058ad24"
+  },
+  ".agents/skills/archify/schemas/sequence.schema.json": {
+    "mtime": 1788236449.0226276,
+    "seen": 1794134503.3635514,
+    "ast_hash": "79badc446feec6d71bbce57e3a60ab1d",
+    "semantic_hash": "79badc446feec6d71bbce57e3a60ab1d"
+  },
+  ".agents/skills/archify/schemas/workflow.schema.json": {
+    "mtime": 1788236449.0226057,
+    "seen": 1794134503.3635542,
+    "ast_hash": "ac64d660e64491fe5294493a5a770f60",
+    "semantic_hash": "ac64d660e64491fe5294493a5a770f60"
+  },
+  ".agents/skills/archify/scripts/check-render-output.mjs": {
+    "mtime": 1788236449.0226896,
+    "seen": 1794134503.363557,
+    "ast_hash": "7f564d8561b7240cbba7451b288bed17",
+    "semantic_hash": "7f564d8561b7240cbba7451b288bed17"
+  },
+  ".agents/skills/archify/scripts/check-update.mjs": {
+    "mtime": 1788236449.0227141,
+    "seen": 1794134503.36356,
+    "ast_hash": "76825132d0f5366a18e18851f22ce244",
+    "semantic_hash": "76825132d0f5366a18e18851f22ce244"
+  },
+  ".agents/skills/archify/scripts/generate-brand-marks.mjs": {
+    "mtime": 1788236449.0228229,
+    "seen": 1794134503.3635628,
+    "ast_hash": "9beb28a95d0b2cd18ede0704aabca9ca",
+    "semantic_hash": "9beb28a95d0b2cd18ede0704aabca9ca"
+  },
+  ".agents/skills/archify/scripts/generate-validators.mjs": {
+    "mtime": 1788236449.0227835,
+    "seen": 1794134503.3635657,
+    "ast_hash": "a829f4ddb265b391a906847ec91c5709",
+    "semantic_hash": "a829f4ddb265b391a906847ec91c5709"
+  },
+  ".agents/skills/archify/scripts/render-examples.mjs": {
+    "mtime": 1788236449.0228999,
+    "seen": 1794134503.3635683,
+    "ast_hash": "8702e168ddc797984323a84da7c26865",
+    "semantic_hash": "8702e168ddc797984323a84da7c26865"
+  },
+  ".agents/skills/archify/scripts/update-contract.mjs": {
+    "mtime": 1788236449.0228229,
+    "seen": 1794134503.3635712,
+    "ast_hash": "4ffbe812021f02d332d09a54ae1e1b33",
+    "semantic_hash": "4ffbe812021f02d332d09a54ae1e1b33"
+  },
+  ".agents/skills/archify/skill-release.json": {
+    "mtime": 1788236448.9953911,
+    "seen": 1794134503.363574,
+    "ast_hash": "98aae4fa47cb5117a927804f928f3b1d",
+    "semantic_hash": "98aae4fa47cb5117a927804f928f3b1d"
+  },
+  ".agents/skills/archify/test/adaptive-reader-layout.test.mjs": {
+    "mtime": 1788236449.0228999,
+    "seen": 1794134503.363577,
+    "ast_hash": "f538fe5634f7434ba83193b65dc28546",
+    "semantic_hash": "f538fe5634f7434ba83193b65dc28546"
+  },
+  ".agents/skills/archify/test/animation.test.mjs": {
+    "mtime": 1788236449.022951,
+    "seen": 1794134503.3635798,
+    "ast_hash": "5078619b250eba756e5cf2132d38a127",
+    "semantic_hash": "5078619b250eba756e5cf2132d38a127"
+  },
+  ".agents/skills/archify/test/architecture-delta.test.mjs": {
+    "mtime": 1788236449.0229747,
+    "seen": 1794134503.3635824,
+    "ast_hash": "61348173e3cc5c63c355fe236407c841",
+    "semantic_hash": "61348173e3cc5c63c355fe236407c841"
+  },
+  ".agents/skills/archify/test/authored-reachability.test.mjs": {
+    "mtime": 1788236449.0229912,
+    "seen": 1794134503.3635852,
+    "ast_hash": "ec53852f14e7b870a9ef6ed69cbf7d2b",
+    "semantic_hash": "ec53852f14e7b870a9ef6ed69cbf7d2b"
+  },
+  ".agents/skills/archify/test/authoring-safety-contract.test.mjs": {
+    "mtime": 1788236449.0230317,
+    "seen": 1794134503.363588,
+    "ast_hash": "fbe4de73a0089de4d942157a8ad47c39",
+    "semantic_hash": "fbe4de73a0089de4d942157a8ad47c39"
+  },
+  ".agents/skills/archify/test/automatic-port-spread.test.mjs": {
+    "mtime": 1788236449.0230575,
+    "seen": 1794134503.363591,
+    "ast_hash": "84c0148e3f94426851c01e670058aceb",
+    "semantic_hash": "84c0148e3f94426851c01e670058aceb"
+  },
+  ".agents/skills/archify/test/base-input-compatibility.test.mjs": {
+    "mtime": 1788236449.0231555,
+    "seen": 1794134503.3635938,
+    "ast_hash": "45511728eb27a7cca307e48f46c52954",
+    "semantic_hash": "45511728eb27a7cca307e48f46c52954"
+  },
+  ".agents/skills/archify/test/brand-marks.test.mjs": {
+    "mtime": 1788236449.0231357,
+    "seen": 1794134503.3635964,
+    "ast_hash": "181d0af1a1b9aecad4fdb53fe0a7806c",
+    "semantic_hash": "181d0af1a1b9aecad4fdb53fe0a7806c"
+  },
+  ".agents/skills/archify/test/chapter-delta-preview.test.mjs": {
+    "mtime": 1788236449.0239859,
+    "seen": 1794134503.3635993,
+    "ast_hash": "1ab4b2d9df852119cc8340eb028fb93e",
+    "semantic_hash": "1ab4b2d9df852119cc8340eb028fb93e"
+  },
+  ".agents/skills/archify/test/chapter-handoff.test.mjs": {
+    "mtime": 1788236449.0231555,
+    "seen": 1794134503.363602,
+    "ast_hash": "7d9d1b22d4f42753259c4c73c37c4b1f",
+    "semantic_hash": "7d9d1b22d4f42753259c4c73c37c4b1f"
+  },
+  ".agents/skills/archify/test/chapter-rail.test.mjs": {
+    "mtime": 1788236449.0240064,
+    "seen": 1794134503.363605,
+    "ast_hash": "ecacd7470d5ccca6973bcc37e34cd694",
+    "semantic_hash": "ecacd7470d5ccca6973bcc37e34cd694"
+  },
+  ".agents/skills/archify/test/checkout-line-endings.test.mjs": {
+    "mtime": 1788236449.0240064,
+    "seen": 1794134503.363608,
+    "ast_hash": "5634d3404ae67dccb3c7b8fe12c16815",
+    "semantic_hash": "5634d3404ae67dccb3c7b8fe12c16815"
+  },
+  ".agents/skills/archify/test/clean-skill-staging.test.mjs": {
+    "mtime": 1788236449.0241022,
+    "seen": 1794134503.3636105,
+    "ast_hash": "a556c3a998a591c493d1d0461257bfaf",
+    "semantic_hash": "a556c3a998a591c493d1d0461257bfaf"
+  },
+  ".agents/skills/archify/test/cli.test.mjs": {
+    "mtime": 1788236449.0240843,
+    "seen": 1794134503.3636131,
+    "ast_hash": "114111adeb5e6c735d7abee219e689ac",
+    "semantic_hash": "114111adeb5e6c735d7abee219e689ac"
+  },
+  ".agents/skills/archify/test/community-proof-intake.test.mjs": {
+    "mtime": 1788236449.0240843,
+    "seen": 1794134503.363616,
+    "ast_hash": "a188e8f1fe49f3f44722a7b62bf53f96",
+    "semantic_hash": "a188e8f1fe49f3f44722a7b62bf53f96"
+  },
+  ".agents/skills/archify/test/cursor-onboarding.test.mjs": {
+    "mtime": 1788236449.024147,
+    "seen": 1794134503.3636189,
+    "ast_hash": "d28093e74ad82abd78942c0aab9ccee1",
+    "semantic_hash": "d28093e74ad82abd78942c0aab9ccee1"
+  },
+  ".agents/skills/archify/test/degraded.test.mjs": {
+    "mtime": 1788236449.0240843,
+    "seen": 1794134503.3636217,
+    "ast_hash": "15495010a15e9aace77a8838907395c0",
+    "semantic_hash": "15495010a15e9aace77a8838907395c0"
+  },
+  ".agents/skills/archify/test/delivery-contract.test.mjs": {
+    "mtime": 1788236449.024147,
+    "seen": 1794134503.3636243,
+    "ast_hash": "44c5fd7aee98f04cb36e099404f12146",
+    "semantic_hash": "44c5fd7aee98f04cb36e099404f12146"
+  },
+  ".agents/skills/archify/test/desktop-reader-browser.test.mjs": {
+    "mtime": 1788236449.0241835,
+    "seen": 1794134503.3636272,
+    "ast_hash": "cfb5d9bf36b7c51c5e697d33ee5a717a",
+    "semantic_hash": "cfb5d9bf36b7c51c5e697d33ee5a717a"
+  },
+  ".agents/skills/archify/test/diagram-guide.test.mjs": {
+    "mtime": 1788236449.0242167,
+    "seen": 1794134503.36363,
+    "ast_hash": "009b6a3bddc84647adbbb2beddf314a6",
+    "semantic_hash": "009b6a3bddc84647adbbb2beddf314a6"
+  },
+  ".agents/skills/archify/test/engineering-profile.test.mjs": {
+    "mtime": 1788236449.0242167,
+    "seen": 1794134503.363633,
+    "ast_hash": "9e4be076c4c20f43f404a63a86b24dad",
+    "semantic_hash": "9e4be076c4c20f43f404a63a86b24dad"
+  },
+  ".agents/skills/archify/test/finder.test.mjs": {
+    "mtime": 1788236449.0243325,
+    "seen": 1794134503.363636,
+    "ast_hash": "25e404e2ba7ceeaf185a116293258ef5",
+    "semantic_hash": "25e404e2ba7ceeaf185a116293258ef5"
+  },
+  ".agents/skills/archify/test/fixtures/automatic-routing-node-border-clearance.workflow.json": {
+    "mtime": 1788236449.0360796,
+    "seen": 1794134503.3636389,
+    "ast_hash": "8555fa88dcae6ccf9d127497aeaec74f",
+    "semantic_hash": "8555fa88dcae6ccf9d127497aeaec74f"
+  },
+  ".agents/skills/archify/test/fixtures/fail-migration-cleanup.mjs": {
+    "mtime": 1788236449.037176,
+    "seen": 1794134503.3636415,
+    "ast_hash": "ee76b491db868d244f229f17d370731e",
+    "semantic_hash": "ee76b491db868d244f229f17d370731e"
+  },
+  ".agents/skills/archify/test/fixtures/issue-126/custom-widths.workflow.json": {
+    "mtime": 1788236449.0389788,
+    "seen": 1794134503.3636446,
+    "ast_hash": "2ea507ac60395ef8a6f3b5f41bba2b9b",
+    "semantic_hash": "2ea507ac60395ef8a6f3b5f41bba2b9b"
+  },
+  ".agents/skills/archify/test/fixtures/issue-126/explicit-route.workflow.json": {
+    "mtime": 1788236449.03902,
+    "seen": 1794134503.3636475,
+    "ast_hash": "50304bdb54bca0b3a1051630d28790ee",
+    "semantic_hash": "50304bdb54bca0b3a1051630d28790ee"
+  },
+  ".agents/skills/archify/test/fixtures/issue-126/explicit-viewbox.workflow.json": {
+    "mtime": 1788236449.0389788,
+    "seen": 1794134503.3636515,
+    "ast_hash": "515cc2a8aa7339204f09259a1dee17c5",
+    "semantic_hash": "515cc2a8aa7339204f09259a1dee17c5"
+  },
+  ".agents/skills/archify/test/fixtures/issue-126/labels.workflow.json": {
+    "mtime": 1788236449.0390759,
+    "seen": 1794134503.3636544,
+    "ast_hash": "42a95bbe78cd0a111336602abae9fde5",
+    "semantic_hash": "42a95bbe78cd0a111336602abae9fde5"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/agent-run.lifecycle.json": {
+    "mtime": 1788236449.03924,
+    "seen": 1794134503.3636575,
+    "ast_hash": "3909060b366d363f73d2b96dcc031790",
+    "semantic_hash": "3909060b366d363f73d2b96dcc031790"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/agent-tool-call.workflow.json": {
+    "mtime": 1788236449.0391576,
+    "seen": 1794134503.3636603,
+    "ast_hash": "24e30f3feb43c62158ee4e4ed7dad35a",
+    "semantic_hash": "24e30f3feb43c62158ee4e4ed7dad35a"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/cache-miss-request.sequence.json": {
+    "mtime": 1788236449.0524461,
+    "seen": 1794134503.3636632,
+    "ast_hash": "0acb98cc10d084e570247df336b88d2d",
+    "semantic_hash": "0acb98cc10d084e570247df336b88d2d"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/event-stream.dataflow.json": {
+    "mtime": 1788236449.0392158,
+    "seen": 1794134503.363666,
+    "ast_hash": "f0cc0ababaf8e0c4a693c358a65ab24f",
+    "semantic_hash": "f0cc0ababaf8e0c4a693c358a65ab24f"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/product-analytics.dataflow.json": {
+    "mtime": 1788236449.0524845,
+    "seen": 1794134503.363669,
+    "ast_hash": "7f6986bf1f6bf5d4751b339c2dd5f50f",
+    "semantic_hash": "7f6986bf1f6bf5d4751b339c2dd5f50f"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/production-deployment.architecture.json": {
+    "mtime": 1788236449.03924,
+    "seen": 1794134503.363672,
+    "ast_hash": "f2bfbed1bab49c7c25ef7277319469ff",
+    "semantic_hash": "f2bfbed1bab49c7c25ef7277319469ff"
+  },
+  ".agents/skills/archify/test/fixtures/v1-baseline/web-app.architecture.json": {
+    "mtime": 1788236449.0524461,
+    "seen": 1794134503.3636749,
+    "ast_hash": "6ef7b52172a72b36cf8fac134b357af4",
+    "semantic_hash": "6ef7b52172a72b36cf8fac134b357af4"
+  },
+  ".agents/skills/archify/test/fixtures/v1-workflow-700x400.workflow.json": {
+    "mtime": 1788236449.0373297,
+    "seen": 1794134503.3636777,
+    "ast_hash": "64bd119f95b5a7b87a5eebc673b0dac6",
+    "semantic_hash": "64bd119f95b5a7b87a5eebc673b0dac6"
+  },
+  ".agents/skills/archify/test/fixtures/v1-workflow-explicit-coordinates.workflow.json": {
+    "mtime": 1788236449.0371964,
+    "seen": 1794134503.3636806,
+    "ast_hash": "013a7277f8a209b399af885fb140e15e",
+    "semantic_hash": "013a7277f8a209b399af885fb140e15e"
+  },
+  ".agents/skills/archify/test/gallery.test.mjs": {
+    "mtime": 1788236449.0242593,
+    "seen": 1794134503.3636832,
+    "ast_hash": "bbb32d3cc1f6c8cff7e03745b205975d",
+    "semantic_hash": "bbb32d3cc1f6c8cff7e03745b205975d"
+  },
+  ".agents/skills/archify/test/generate-validators.test.mjs": {
+    "mtime": 1788236449.0246286,
+    "seen": 1794134503.363686,
+    "ast_hash": "69440f4df69ac854cdff75786788ed87",
+    "semantic_hash": "69440f4df69ac854cdff75786788ed87"
+  },
+  ".agents/skills/archify/test/generated-artifact-xml.test.mjs": {
+    "mtime": 1788236449.0243325,
+    "seen": 1794134503.363689,
+    "ast_hash": "6f1d6e286a2bd49ef8e4f5a5382097f6",
+    "semantic_hash": "6f1d6e286a2bd49ef8e4f5a5382097f6"
+  },
+  ".agents/skills/archify/test/geometry.test.mjs": {
+    "mtime": 1788236449.0251672,
+    "seen": 1794134503.3636918,
+    "ast_hash": "7b8d8e8d348296d8202ae0fdf97d4d0f",
+    "semantic_hash": "7b8d8e8d348296d8202ae0fdf97d4d0f"
+  },
+  ".agents/skills/archify/test/golden.mjs": {
+    "mtime": 1788236449.0244231,
+    "seen": 1794134503.3636947,
+    "ast_hash": "580258dd983ed85332cb6ca553c583d2",
+    "semantic_hash": "580258dd983ed85332cb6ca553c583d2"
+  },
+  ".agents/skills/archify/test/grid.test.mjs": {
+    "mtime": 1788236449.0244422,
+    "seen": 1794134503.3636973,
+    "ast_hash": "4758019f2cbabca71279f7a8563e18ba",
+    "semantic_hash": "4758019f2cbabca71279f7a8563e18ba"
+  },
+  ".agents/skills/archify/test/guide-page.test.mjs": {
+    "mtime": 1788236449.024501,
+    "seen": 1794134503.3637002,
+    "ast_hash": "1711c5abad3744c5bb40b9fcc34bc1ae",
+    "semantic_hash": "1711c5abad3744c5bb40b9fcc34bc1ae"
+  },
+  ".agents/skills/archify/test/guide.test.mjs": {
+    "mtime": 1788236449.0252588,
+    "seen": 1794134503.363703,
+    "ast_hash": "93dfa3ffc2ebd66c5b20023e2c7040db",
+    "semantic_hash": "93dfa3ffc2ebd66c5b20023e2c7040db"
+  },
+  ".agents/skills/archify/test/guided-views.test.mjs": {
+    "mtime": 1788236449.0251672,
+    "seen": 1794134503.3637059,
+    "ast_hash": "94333a294d500d015d67ef0b100f8e2e",
+    "semantic_hash": "94333a294d500d015d67ef0b100f8e2e"
+  },
+  ".agents/skills/archify/test/helpers/xml.mjs": {
+    "mtime": 1788236449.0372188,
+    "seen": 1794134503.3637087,
+    "ast_hash": "da2ab599d548df403f8c10471e274608",
+    "semantic_hash": "da2ab599d548df403f8c10471e274608"
+  },
+  ".agents/skills/archify/test/i18n.test.mjs": {
+    "mtime": 1788236449.0252588,
+    "seen": 1794134503.3637116,
+    "ast_hash": "dd2330028e308be3c4eb40c5f9f8e338",
+    "semantic_hash": "dd2330028e308be3c4eb40c5f9f8e338"
+  },
+  ".agents/skills/archify/test/intent-trace.test.mjs": {
+    "mtime": 1788236449.0252588,
+    "seen": 1794134503.3637142,
+    "ast_hash": "f8b10508993fa6e97fb15cc3f2de86f4",
+    "semantic_hash": "f8b10508993fa6e97fb15cc3f2de86f4"
+  },
+  ".agents/skills/archify/test/landing.test.mjs": {
+    "mtime": 1788236449.0253568,
+    "seen": 1794134503.363717,
+    "ast_hash": "36f981e10fa51758c1abe0f909f27477",
+    "semantic_hash": "36f981e10fa51758c1abe0f909f27477"
+  },
+  ".agents/skills/archify/test/layout-rules.test.mjs": {
+    "mtime": 1788236449.0253568,
+    "seen": 1794134503.36372,
+    "ast_hash": "08d346010bec52accd24fef168756d0a",
+    "semantic_hash": "08d346010bec52accd24fef168756d0a"
+  },
+  ".agents/skills/archify/test/legend-contract.test.mjs": {
+    "mtime": 1788236449.0254736,
+    "seen": 1794134503.3637228,
+    "ast_hash": "9ffeb59a895b2493362f9e1919c89115",
+    "semantic_hash": "9ffeb59a895b2493362f9e1919c89115"
+  },
+  ".agents/skills/archify/test/motion-governor.test.mjs": {
+    "mtime": 1788236449.0254736,
+    "seen": 1794134503.3637257,
+    "ast_hash": "33b82a6f7ab48481d830c857c1a33e3b",
+    "semantic_hash": "33b82a6f7ab48481d830c857c1a33e3b"
+  },
+  ".agents/skills/archify/test/open-artifact.test.mjs": {
+    "mtime": 1788236449.0254462,
+    "seen": 1794134503.3637283,
+    "ast_hash": "03af594587db061b712c53ed35e42e9e",
+    "semantic_hash": "03af594587db061b712c53ed35e42e9e"
+  },
+  ".agents/skills/archify/test/ordinary-model-floor.test.mjs": {
+    "mtime": 1788236449.0255218,
+    "seen": 1794134503.3637311,
+    "ast_hash": "5eb7d5ee0c8f5a449532f0fe3de0aaa3",
+    "semantic_hash": "5eb7d5ee0c8f5a449532f0fe3de0aaa3"
+  },
+  ".agents/skills/archify/test/output-path.test.mjs": {
+    "mtime": 1788236449.025579,
+    "seen": 1794134503.363734,
+    "ast_hash": "2db17edc42c6f18911f9a3ff8bea637f",
+    "semantic_hash": "2db17edc42c6f18911f9a3ff8bea637f"
+  },
+  ".agents/skills/archify/test/presentation.test.mjs": {
+    "mtime": 1788236449.0255616,
+    "seen": 1794134503.3637369,
+    "ast_hash": "f4b737eb02b84b3addb262d30161305e",
+    "semantic_hash": "f4b737eb02b84b3addb262d30161305e"
+  },
+  ".agents/skills/archify/test/preset-tryon.test.mjs": {
+    "mtime": 1788236449.0256214,
+    "seen": 1794134503.3637397,
+    "ast_hash": "0521bd5599b0e234711950c1595c056c",
+    "semantic_hash": "0521bd5599b0e234711950c1595c056c"
+  },
+  ".agents/skills/archify/test/preview-contract.test.mjs": {
+    "mtime": 1788236449.0256214,
+    "seen": 1794134503.3637424,
+    "ast_hash": "2b3f704358901b67062b2dd751128de3",
+    "semantic_hash": "2b3f704358901b67062b2dd751128de3"
+  },
+  ".agents/skills/archify/test/preview.test.mjs": {
+    "mtime": 1788236449.0257745,
+    "seen": 1794134503.3637455,
+    "ast_hash": "d3d088949513e42bf6b2814bdf1ea9fe",
+    "semantic_hash": "d3d088949513e42bf6b2814bdf1ea9fe"
+  },
+  ".agents/skills/archify/test/proof-aperture.test.mjs": {
+    "mtime": 1788236449.0256648,
+    "seen": 1794134503.3637483,
+    "ast_hash": "4c2e112c608af721d8688e3bdfd4e9d3",
+    "semantic_hash": "4c2e112c608af721d8688e3bdfd4e9d3"
+  },
+  ".agents/skills/archify/test/reach-share-card.test.mjs": {
+    "mtime": 1788236449.0256999,
+    "seen": 1794134503.3637514,
+    "ast_hash": "69083cc537f83a91eb3b4ddbf31c0bbf",
+    "semantic_hash": "69083cc537f83a91eb3b4ddbf31c0bbf"
+  },
+  ".agents/skills/archify/test/readme-showcase.test.mjs": {
+    "mtime": 1788236449.0257313,
+    "seen": 1794134503.3637543,
+    "ast_hash": "4c1b1f1cfee4355ff1ab7aabd2c26cf3",
+    "semantic_hash": "4c1b1f1cfee4355ff1ab7aabd2c26cf3"
+  },
+  ".agents/skills/archify/test/real-repository-proof.test.mjs": {
+    "mtime": 1788236449.0257313,
+    "seen": 1794134503.3637571,
+    "ast_hash": "d7501af6767bfa104dbdfe38cb48ac40",
+    "semantic_hash": "d7501af6767bfa104dbdfe38cb48ac40"
+  },
+  ".agents/skills/archify/test/relationship-direct-explorer.test.mjs": {
+    "mtime": 1788236449.0267181,
+    "seen": 1794134503.3637598,
+    "ast_hash": "4e2d098c223b599f4862b01dfc0fb46a",
+    "semantic_hash": "4e2d098c223b599f4862b01dfc0fb46a"
+  },
+  ".agents/skills/archify/test/relationship-lens.test.mjs": {
+    "mtime": 1788236449.0257745,
+    "seen": 1794134503.3637626,
+    "ast_hash": "38c022c5a8fb2b0c7357b40654cd9902",
+    "semantic_hash": "38c022c5a8fb2b0c7357b40654cd9902"
+  },
+  ".agents/skills/archify/test/relationship-permalink.test.mjs": {
+    "mtime": 1788236449.0258093,
+    "seen": 1794134503.3637655,
+    "ast_hash": "e676eb70dd156c031680a91f564c2a55",
+    "semantic_hash": "e676eb70dd156c031680a91f564c2a55"
+  },
+  ".agents/skills/archify/test/relationship-pulse.test.mjs": {
+    "mtime": 1788236449.0267181,
+    "seen": 1794134503.3637683,
+    "ast_hash": "c1232c3d5b3f1dca1735ad228c8f1053",
+    "semantic_hash": "c1232c3d5b3f1dca1735ad228c8f1053"
+  },
+  ".agents/skills/archify/test/release-identity.test.mjs": {
+    "mtime": 1788236449.0268228,
+    "seen": 1794134503.3637714,
+    "ast_hash": "3b624062faa469e6f47e7501625bd5e6",
+    "semantic_hash": "3b624062faa469e6f47e7501625bd5e6"
+  },
+  ".agents/skills/archify/test/release-package-gates.test.mjs": {
+    "mtime": 1788236449.0267181,
+    "seen": 1794134503.3637743,
+    "ast_hash": "3e50f03b1b112852f057f95d5f05126f",
+    "semantic_hash": "3e50f03b1b112852f057f95d5f05126f"
+  },
+  ".agents/skills/archify/test/render-output-checks.test.mjs": {
+    "mtime": 1788236449.026798,
+    "seen": 1794134503.363777,
+    "ast_hash": "3566d817862917fcb8bac06517daccb0",
+    "semantic_hash": "3566d817862917fcb8bac06517daccb0"
+  },
+  ".agents/skills/archify/test/repair-receipt.test.mjs": {
+    "mtime": 1788236449.0268228,
+    "seen": 1794134503.3637798,
+    "ast_hash": "5110ebcbd751d855772bbb78cd8a4414",
+    "semantic_hash": "5110ebcbd751d855772bbb78cd8a4414"
+  },
+  ".agents/skills/archify/test/repository-evidence.test.mjs": {
+    "mtime": 1788236449.0268228,
+    "seen": 1794134503.3637826,
+    "ast_hash": "3a3cd6a0c4d005f2bb4aea5f56d891e4",
+    "semantic_hash": "3a3cd6a0c4d005f2bb4aea5f56d891e4"
+  },
+  ".agents/skills/archify/test/repository-language-metadata.test.mjs": {
+    "mtime": 1788236449.0268953,
+    "seen": 1794134503.3637855,
+    "ast_hash": "242e9b562384e7c7a18ded440e4b46c4",
+    "semantic_hash": "242e9b562384e7c7a18ded440e4b46c4"
+  },
+  ".agents/skills/archify/test/route-journey.test.mjs": {
+    "mtime": 1788236449.0268953,
+    "seen": 1794134503.3637884,
+    "ast_hash": "ab9422f6a4226f350d246778aa2f77b5",
+    "semantic_hash": "ab9422f6a4226f350d246778aa2f77b5"
+  },
+  ".agents/skills/archify/test/route-probe.test.mjs": {
+    "mtime": 1788236449.0269334,
+    "seen": 1794134503.363791,
+    "ast_hash": "0fb3c337d1894772b6c3162e894c0338",
+    "semantic_hash": "0fb3c337d1894772b6c3162e894c0338"
+  },
+  ".agents/skills/archify/test/route-share-card.test.mjs": {
+    "mtime": 1788236449.0270798,
+    "seen": 1794134503.363794,
+    "ast_hash": "c2f5e655ff331272d7d6ed96c090347a",
+    "semantic_hash": "c2f5e655ff331272d7d6ed96c090347a"
+  },
+  ".agents/skills/archify/test/semantic-camera.test.mjs": {
+    "mtime": 1788236449.026966,
+    "seen": 1794134503.363797,
+    "ast_hash": "1ed2a0be02ccd985a68988f72d1eea3e",
+    "semantic_hash": "1ed2a0be02ccd985a68988f72d1eea3e"
+  },
+  ".agents/skills/archify/test/semantic-flow.test.mjs": {
+    "mtime": 1788236449.026966,
+    "seen": 1794134503.3638,
+    "ast_hash": "4d9e24c021c3dc4ec3ac0f273edf2cfc",
+    "semantic_hash": "4d9e24c021c3dc4ec3ac0f273edf2cfc"
+  },
+  ".agents/skills/archify/test/semantic-legend-gateway.test.mjs": {
+    "mtime": 1788236449.0270207,
+    "seen": 1794134503.363803,
+    "ast_hash": "eb5c9d560d678e78f4bf3989dfad741c",
+    "semantic_hash": "eb5c9d560d678e78f4bf3989dfad741c"
+  },
+  ".agents/skills/archify/test/semantic-lens.test.mjs": {
+    "mtime": 1788236449.0270452,
+    "seen": 1794134503.3638058,
+    "ast_hash": "97787245f1fc189c774ae211c2d60cc9",
+    "semantic_hash": "97787245f1fc189c774ae211c2d60cc9"
+  },
+  ".agents/skills/archify/test/semantic-passport.test.mjs": {
+    "mtime": 1788236449.0271082,
+    "seen": 1794134503.3638084,
+    "ast_hash": "7351f985bfc60f885ef8190e8523191a",
+    "semantic_hash": "7351f985bfc60f885ef8190e8523191a"
+  },
+  ".agents/skills/archify/test/semantic-radar.test.mjs": {
+    "mtime": 1788236449.0271082,
+    "seen": 1794134503.3638113,
+    "ast_hash": "29de435f70aad475357e7c844ab8a75d",
+    "semantic_hash": "29de435f70aad475357e7c844ab8a75d"
+  },
+  ".agents/skills/archify/test/semantic-zoom.test.mjs": {
+    "mtime": 1788236449.0271082,
+    "seen": 1794134503.363814,
+    "ast_hash": "7575b4c2ebfd9488a040b3c243d42a09",
+    "semantic_hash": "7575b4c2ebfd9488a040b3c243d42a09"
+  },
+  ".agents/skills/archify/test/sequence-column-fit.test.mjs": {
+    "mtime": 1788236449.0278287,
+    "seen": 1794134503.363817,
+    "ast_hash": "147302a1b1291758352bbc9db7b7d366",
+    "semantic_hash": "147302a1b1291758352bbc9db7b7d366"
+  },
+  ".agents/skills/archify/test/settled-flow.test.mjs": {
+    "mtime": 1788236449.0278287,
+    "seen": 1794134503.3638198,
+    "ast_hash": "8b4959db0543cc2f4dc1ac29cade4dac",
+    "semantic_hash": "8b4959db0543cc2f4dc1ac29cade4dac"
+  },
+  ".agents/skills/archify/test/share-card-export.test.mjs": {
+    "mtime": 1788236449.027859,
+    "seen": 1794134503.3638227,
+    "ast_hash": "cc39ec96bbf510dda2497ef5b4e9c081",
+    "semantic_hash": "cc39ec96bbf510dda2497ef5b4e9c081"
+  },
+  ".agents/skills/archify/test/site-language-continuity.test.mjs": {
+    "mtime": 1788236449.027941,
+    "seen": 1794134503.3638253,
+    "ast_hash": "7d77f9e9b94088a54165db1adcad754f",
+    "semantic_hash": "7d77f9e9b94088a54165db1adcad754f"
+  },
+  ".agents/skills/archify/test/site-language-integration.mjs": {
+    "mtime": 1788236449.0279164,
+    "seen": 1794134503.3638282,
+    "ast_hash": "eac4aaa9c44a1daabbf64ee4d52414de",
+    "semantic_hash": "eac4aaa9c44a1daabbf64ee4d52414de"
+  },
+  ".agents/skills/archify/test/skill-metadata.test.mjs": {
+    "mtime": 1788236449.027941,
+    "seen": 1794134503.363831,
+    "ast_hash": "ed811e5afd24d0aa057739c40074fbb4",
+    "semantic_hash": "ed811e5afd24d0aa057739c40074fbb4"
+  },
+  ".agents/skills/archify/test/stable-update-manifest.test.mjs": {
+    "mtime": 1788236449.0280018,
+    "seen": 1794134503.3638341,
+    "ast_hash": "52b33f2e72e35ca0cb0a737c79352941",
+    "semantic_hash": "52b33f2e72e35ca0cb0a737c79352941"
+  },
+  ".agents/skills/archify/test/start-page.test.mjs": {
+    "mtime": 1788236449.0280263,
+    "seen": 1794134503.363837,
+    "ast_hash": "1cf646cd965b8d7a52483b967377514c",
+    "semantic_hash": "1cf646cd965b8d7a52483b967377514c"
+  },
+  ".agents/skills/archify/test/story-beat-navigator.test.mjs": {
+    "mtime": 1788236449.0280263,
+    "seen": 1794134503.3638396,
+    "ast_hash": "064b63c26d9bb8720566a35d84ab6aac",
+    "semantic_hash": "064b63c26d9bb8720566a35d84ab6aac"
+  },
+  ".agents/skills/archify/test/story-carrier.test.mjs": {
+    "mtime": 1788236449.0280263,
+    "seen": 1794134503.3638425,
+    "ast_hash": "4dd711bbdc7994a07874a09538777bca",
+    "semantic_hash": "4dd711bbdc7994a07874a09538777bca"
+  },
+  ".agents/skills/archify/test/story-director-strip.test.mjs": {
+    "mtime": 1788236449.0281901,
+    "seen": 1794134503.3638453,
+    "ast_hash": "7e1324e37cd53c3f8f1645809fcf37ff",
+    "semantic_hash": "7e1324e37cd53c3f8f1645809fcf37ff"
+  },
+  ".agents/skills/archify/test/story-follow-camera.test.mjs": {
+    "mtime": 1788236449.028262,
+    "seen": 1794134503.3638484,
+    "ast_hash": "b54fb6c7cd2fc82261025465469e96c1",
+    "semantic_hash": "b54fb6c7cd2fc82261025465469e96c1"
+  },
+  ".agents/skills/archify/test/story-horizon.test.mjs": {
+    "mtime": 1788236449.0280876,
+    "seen": 1794134503.3638513,
+    "ast_hash": "9a282133c7810d46deb758527ba10ecf",
+    "semantic_hash": "9a282133c7810d46deb758527ba10ecf"
+  },
+  ".agents/skills/archify/test/story-moment-link.test.mjs": {
+    "mtime": 1788236449.0281298,
+    "seen": 1794134503.3638542,
+    "ast_hash": "80b22d925f39cfdbe03ca1acdf1be1e3",
+    "semantic_hash": "80b22d925f39cfdbe03ca1acdf1be1e3"
+  },
+  ".agents/skills/archify/test/story-shelf.test.mjs": {
+    "mtime": 1788236449.0281901,
+    "seen": 1794134503.3638568,
+    "ast_hash": "3cbe55cf48b30d90525f906240d4b383",
+    "semantic_hash": "3cbe55cf48b30d90525f906240d4b383"
+  },
+  ".agents/skills/archify/test/story-trail.test.mjs": {
+    "mtime": 1788236449.028262,
+    "seen": 1794134503.3638597,
+    "ast_hash": "536458cc872263ece837815420793302",
+    "semantic_hash": "536458cc872263ece837815420793302"
+  },
+  ".agents/skills/archify/test/toolbar-polish.test.mjs": {
+    "mtime": 1788236449.0291111,
+    "seen": 1794134503.3638625,
+    "ast_hash": "9a310fa5706e111e46c16fc6340d7b46",
+    "semantic_hash": "9a310fa5706e111e46c16fc6340d7b46"
+  },
+  ".agents/skills/archify/test/update-contract.test.mjs": {
+    "mtime": 1788236449.0290766,
+    "seen": 1794134503.3638654,
+    "ast_hash": "fd521c3087798ee6927bfe14e280eeb5",
+    "semantic_hash": "fd521c3087798ee6927bfe14e280eeb5"
+  },
+  ".agents/skills/archify/test/update-notifier.test.mjs": {
+    "mtime": 1788236449.0291111,
+    "seen": 1794134503.3638682,
+    "ast_hash": "08ae4640b7ba1ea11780996215ba0708",
+    "semantic_hash": "08ae4640b7ba1ea11780996215ba0708"
+  },
+  ".agents/skills/archify/test/v1-compatibility.test.mjs": {
+    "mtime": 1788236449.0291111,
+    "seen": 1794134503.3638709,
+    "ast_hash": "2be9174e155a094e2cb80f7fd2ef7336",
+    "semantic_hash": "2be9174e155a094e2cb80f7fd2ef7336"
+  },
+  ".agents/skills/archify/test/vertical-edge.test.mjs": {
+    "mtime": 1788236449.0291655,
+    "seen": 1794134503.3638737,
+    "ast_hash": "a6b220fbcbdca27dfb16d7a28d3f2e78",
+    "semantic_hash": "a6b220fbcbdca27dfb16d7a28d3f2e78"
+  },
+  ".agents/skills/archify/test/viewer-chrome-layout.test.mjs": {
+    "mtime": 1788236449.0291927,
+    "seen": 1794134503.3638766,
+    "ast_hash": "ac238718f89c106f450d4eb817e43a56",
+    "semantic_hash": "ac238718f89c106f450d4eb817e43a56"
+  },
+  ".agents/skills/archify/test/visual-check.test.mjs": {
+    "mtime": 1788236449.0291927,
+    "seen": 1794134503.3638794,
+    "ast_hash": "ce2441af25f9d839345c7d6cae9ebae9",
+    "semantic_hash": "ce2441af25f9d839345c7d6cae9ebae9"
+  },
+  ".agents/skills/archify/test/webm-artifact.smoke.mjs": {
+    "mtime": 1788236449.0292342,
+    "seen": 1794134503.3638823,
+    "ast_hash": "730a50bb69b396242e5a4bdba6e0872c",
+    "semantic_hash": "730a50bb69b396242e5a4bdba6e0872c"
+  },
+  ".agents/skills/archify/test/workflow-compiler-hard-contract.test.mjs": {
+    "mtime": 1788236449.0292342,
+    "seen": 1794134503.3638852,
+    "ast_hash": "9923a2ef3db3a790a482a2328b939c5f",
+    "semantic_hash": "9923a2ef3db3a790a482a2328b939c5f"
+  },
+  ".agents/skills/archify/test/workflow-compiler.test.mjs": {
+    "mtime": 1788236449.029296,
+    "seen": 1794134503.3638878,
+    "ast_hash": "ffdaedbf28d6f9d7b6a2d3829f807ddb",
+    "semantic_hash": "ffdaedbf28d6f9d7b6a2d3829f807ddb"
+  },
+  ".agents/skills/archify/test/workflow-migration.test.mjs": {
+    "mtime": 1788236449.029296,
+    "seen": 1794134503.3638906,
+    "ast_hash": "c3e5594a56b628620b139f5c02f91df1",
+    "semantic_hash": "c3e5594a56b628620b139f5c02f91df1"
+  },
+  ".agents/skills/archify/test/workflow-semantic-contract.test.mjs": {
+    "mtime": 1788236449.0293686,
+    "seen": 1794134503.3638957,
+    "ast_hash": "b03454a5e38fe63cb9689f922148ae21",
+    "semantic_hash": "b03454a5e38fe63cb9689f922148ae21"
+  },
+  "backend/package.json": {
+    "mtime": 1784480174.962327,
+    "seen": 1794134503.3638983,
+    "ast_hash": "e33ffd4eb12af49fa25e2049ff2acb5e",
+    "semantic_hash": "e33ffd4eb12af49fa25e2049ff2acb5e"
+  },
+  "backend/src/app.js": {
+    "mtime": 1784552860.5067549,
+    "seen": 1794134503.3639011,
+    "ast_hash": "6b8358a45ac43f444c23cfaa8823f636",
+    "semantic_hash": "6b8358a45ac43f444c23cfaa8823f636"
+  },
+  "backend/src/config/database.js": {
+    "mtime": 1785057429.106563,
+    "seen": 1794134503.3639066,
+    "ast_hash": "9bbf6b04f946550cd691c971a2225ce7",
+    "semantic_hash": "9bbf6b04f946550cd691c971a2225ce7"
+  },
+  "backend/src/middleware/auth.js": {
+    "mtime": 1784480386.1669385,
+    "seen": 1794134503.3639095,
+    "ast_hash": "19436c94f829e816349c078a3833096d",
+    "semantic_hash": "19436c94f829e816349c078a3833096d"
+  },
+  "backend/src/routes/auth.js": {
+    "mtime": 1784480402.1970446,
+    "seen": 1794134503.363912,
+    "ast_hash": "a173a7249e7a0b05fea96b4c4ca85b16",
+    "semantic_hash": "a173a7249e7a0b05fea96b4c4ca85b16"
+  },
+  "backend/src/routes/packages.js": {
+    "mtime": 1784543474.4708881,
+    "seen": 1794134503.3639152,
+    "ast_hash": "498dc20af695f1a266e3523f2a18345d",
+    "semantic_hash": "498dc20af695f1a266e3523f2a18345d"
+  },
+  "backend/src/routes/plans.js": {
+    "mtime": 1784552853.2888234,
+    "seen": 1794134503.363918,
+    "ast_hash": "9e91d50bc074878428a4ada23347a347",
+    "semantic_hash": "9e91d50bc074878428a4ada23347a347"
+  },
+  "backend/src/routes/templates.js": {
+    "mtime": 1784480464.2274652,
+    "seen": 1794134503.363921,
+    "ast_hash": "193de78e8e078c7830aaef775841f8ac",
+    "semantic_hash": "193de78e8e078c7830aaef775841f8ac"
+  },
+  "backend/src/routes/workspaces.js": {
+    "mtime": 1785057469.613627,
+    "seen": 1794134503.363924,
+    "ast_hash": "277d5745481d14a078ec20fedafc5130",
+    "semantic_hash": "277d5745481d14a078ec20fedafc5130"
+  },
+  "backend/src/routes/yaml.js": {
+    "mtime": 1784544802.90929,
+    "seen": 1794134503.363927,
+    "ast_hash": "881baa23be1f77c92444e0318b67200d",
+    "semantic_hash": "881baa23be1f77c92444e0318b67200d"
+  },
+  "backend/src/utils/logger.js": {
+    "mtime": 1784480317.6798317,
+    "seen": 1794134503.3639295,
+    "ast_hash": "27e3c11a265fed42912fee548c15879c",
+    "semantic_hash": "27e3c11a265fed42912fee548c15879c"
+  },
+  "docs/architecture/devspaces-architecture.json": {
+    "mtime": 1788237073.9553373,
+    "seen": 1794134503.3639324,
+    "ast_hash": "6456ddb60abedd15254c3021607f0ba8",
+    "semantic_hash": "6456ddb60abedd15254c3021607f0ba8"
+  },
+  "docs/architecture/devspaces-architecture.visual-check.json": {
+    "mtime": 1788237097.166645,
+    "seen": 1794134503.3639355,
+    "ast_hash": "3a8fbe621ffb4cda02e8e9f9549bafe8",
+    "semantic_hash": "3a8fbe621ffb4cda02e8e9f9549bafe8"
+  },
+  "frontend/.agents/skills/brand/scripts/extract-colors.cjs": {
+    "mtime": 1784544134.135697,
+    "seen": 1794134503.3639383,
+    "ast_hash": "267ef00a878b8c0cec252443796c6122",
+    "semantic_hash": "267ef00a878b8c0cec252443796c6122"
+  },
+  "frontend/.agents/skills/brand/scripts/inject-brand-context.cjs": {
+    "mtime": 1784544134.1514695,
+    "seen": 1794134503.3639412,
+    "ast_hash": "72ab4372fcdb90d68b5cb09b912e34f4",
+    "semantic_hash": "72ab4372fcdb90d68b5cb09b912e34f4"
+  },
+  "frontend/.agents/skills/brand/scripts/sync-brand-to-tokens.cjs": {
+    "mtime": 1784544134.1559875,
+    "seen": 1794134503.363944,
+    "ast_hash": "0bd6e8f1cb486753d11da715a548650a",
+    "semantic_hash": "0bd6e8f1cb486753d11da715a548650a"
+  },
+  "frontend/.agents/skills/brand/scripts/tests/test_sync_brand_to_tokens.py": {
+    "mtime": 1784544134.148157,
+    "seen": 1794134503.3639467,
+    "ast_hash": "1cc075890cd68fa5c5f7463b9e1a4618",
+    "semantic_hash": "1cc075890cd68fa5c5f7463b9e1a4618"
+  },
+  "frontend/.agents/skills/brand/scripts/validate-asset.cjs": {
+    "mtime": 1784544134.1398733,
+    "seen": 1794134503.3639495,
+    "ast_hash": "8217a1364af59e1acfb95d71fd41df1e",
+    "semantic_hash": "8217a1364af59e1acfb95d71fd41df1e"
+  },
+  "frontend/.agents/skills/design-system/scripts/embed-tokens.cjs": {
+    "mtime": 1784544134.3890326,
+    "seen": 1794134503.3639524,
+    "ast_hash": "d50aed608ed2c44c64c006b1fd915663",
+    "semantic_hash": "d50aed608ed2c44c64c006b1fd915663"
+  },
+  "frontend/.agents/skills/design-system/scripts/fetch-background.py": {
+    "mtime": 1784544134.4030616,
+    "seen": 1794134503.3639553,
+    "ast_hash": "3269f2ebc8024e55b65008108910f3d4",
+    "semantic_hash": "3269f2ebc8024e55b65008108910f3d4"
+  },
+  "frontend/.agents/skills/design-system/scripts/generate-slide.py": {
+    "mtime": 1784544134.376476,
+    "seen": 1794134503.3639584,
+    "ast_hash": "622d80cd7d9696f269e2da6b063754f7",
+    "semantic_hash": "622d80cd7d9696f269e2da6b063754f7"
+  },
+  "frontend/.agents/skills/design-system/scripts/generate-tokens.cjs": {
+    "mtime": 1784544134.3941448,
+    "seen": 1794134503.363961,
+    "ast_hash": "a9a15066eeca1f70bd2edb90c645c9eb",
+    "semantic_hash": "a9a15066eeca1f70bd2edb90c645c9eb"
+  },
+  "frontend/.agents/skills/design-system/scripts/html-token-validator.py": {
+    "mtime": 1784544134.377105,
+    "seen": 1794134503.3639638,
+    "ast_hash": "1d18dae9d3d916137c50df5ec7e65039",
+    "semantic_hash": "1d18dae9d3d916137c50df5ec7e65039"
+  },
+  "frontend/.agents/skills/design-system/scripts/search-slides.py": {
+    "mtime": 1784544134.402185,
+    "seen": 1794134503.3639667,
+    "ast_hash": "bc70c45549014b579fb2a27f3acf3d2e",
+    "semantic_hash": "bc70c45549014b579fb2a27f3acf3d2e"
+  },
+  "frontend/.agents/skills/design-system/scripts/slide-token-validator.py": {
+    "mtime": 1784544134.3956318,
+    "seen": 1794134503.3639696,
+    "ast_hash": "ee5d76c06903f98a460a8661e150c5d3",
+    "semantic_hash": "ee5d76c06903f98a460a8661e150c5d3"
+  },
+  "frontend/.agents/skills/design-system/scripts/slide_search_core.py": {
+    "mtime": 1784544134.3934472,
+    "seen": 1794134503.3639724,
+    "ast_hash": "994ab50455710fce437399e86df23286",
+    "semantic_hash": "994ab50455710fce437399e86df23286"
+  },
+  "frontend/.agents/skills/design-system/scripts/tests/test_validate_tokens.py": {
+    "mtime": 1784544134.4015617,
+    "seen": 1794134503.3639753,
+    "ast_hash": "32a9d34bbfa0041852963c189ea0ee5c",
+    "semantic_hash": "32a9d34bbfa0041852963c189ea0ee5c"
+  },
+  "frontend/.agents/skills/design-system/scripts/validate-tokens.cjs": {
+    "mtime": 1784544134.3753788,
+    "seen": 1794134503.3639781,
+    "ast_hash": "ebb5e5897d942f59ecd76bf710d06dff",
+    "semantic_hash": "ebb5e5897d942f59ecd76bf710d06dff"
+  },
+  "frontend/.agents/skills/design-system/templates/design-tokens-starter.json": {
+    "mtime": 1784544134.4045024,
+    "seen": 1794134503.363981,
+    "ast_hash": "a5771c378d6fea057242eeebe83a7747",
+    "semantic_hash": "a5771c378d6fea057242eeebe83a7747"
+  },
+  "frontend/.agents/skills/design/scripts/cip/core.py": {
+    "mtime": 1784544134.3551538,
+    "seen": 1794134503.3639839,
+    "ast_hash": "9fcf192c150e285ab6176a9bbacd475b",
+    "semantic_hash": "9fcf192c150e285ab6176a9bbacd475b"
+  },
+  "frontend/.agents/skills/design/scripts/cip/generate.py": {
+    "mtime": 1784544134.3520138,
+    "seen": 1794134503.3639867,
+    "ast_hash": "5662ddd34b366544e6541686ec9c8d22",
+    "semantic_hash": "5662ddd34b366544e6541686ec9c8d22"
+  },
+  "frontend/.agents/skills/design/scripts/cip/render-html.py": {
+    "mtime": 1784544134.3496435,
+    "seen": 1794134503.3639898,
+    "ast_hash": "6fe3ce567110811670f05f40d386b48f",
+    "semantic_hash": "6fe3ce567110811670f05f40d386b48f"
+  },
+  "frontend/.agents/skills/design/scripts/cip/search.py": {
+    "mtime": 1784544134.3507214,
+    "seen": 1794134503.3639927,
+    "ast_hash": "21a63380316bd899c49302e1b9a59191",
+    "semantic_hash": "21a63380316bd899c49302e1b9a59191"
+  },
+  "frontend/.agents/skills/design/scripts/icon/generate.py": {
+    "mtime": 1784544134.3368878,
+    "seen": 1794134503.3639953,
+    "ast_hash": "b142cc490fdf8a45bcf95bfe972284df",
+    "semantic_hash": "b142cc490fdf8a45bcf95bfe972284df"
+  },
+  "frontend/.agents/skills/design/scripts/logo/core.py": {
+    "mtime": 1784544134.3437507,
+    "seen": 1794134503.3639982,
+    "ast_hash": "b8ea226dde31603e5a5e790641334055",
+    "semantic_hash": "b8ea226dde31603e5a5e790641334055"
+  },
+  "frontend/.agents/skills/design/scripts/logo/generate.py": {
+    "mtime": 1784544134.3421268,
+    "seen": 1794134503.364001,
+    "ast_hash": "6f973ff8ea948cb774340703c8b51b54",
+    "semantic_hash": "6f973ff8ea948cb774340703c8b51b54"
+  },
+  "frontend/.agents/skills/design/scripts/logo/search.py": {
+    "mtime": 1784544134.339404,
+    "seen": 1794134503.364004,
+    "ast_hash": "56aa8e1e15479f304a7e4709a767c98b",
+    "semantic_hash": "56aa8e1e15479f304a7e4709a767c98b"
+  },
+  "frontend/.agents/skills/ui-styling/scripts/shadcn_add.py": {
+    "mtime": 1784544134.4345546,
+    "seen": 1794134503.3640068,
+    "ast_hash": "4eb5eb020e3b45a8f73f4a371abbdbe1",
+    "semantic_hash": "4eb5eb020e3b45a8f73f4a371abbdbe1"
+  },
+  "frontend/.agents/skills/ui-styling/scripts/tailwind_config_gen.py": {
+    "mtime": 1784544134.4339337,
+    "seen": 1794134503.3640096,
+    "ast_hash": "cafc602e66323d217188d319c9a0412e",
+    "semantic_hash": "cafc602e66323d217188d319c9a0412e"
+  },
+  "frontend/.agents/skills/ui-styling/scripts/tests/coverage-ui.json": {
+    "mtime": 1784544134.4378314,
+    "seen": 1794134503.3640125,
+    "ast_hash": "42c486def8b180c1e72b1e7b865b9607",
+    "semantic_hash": "42c486def8b180c1e72b1e7b865b9607"
+  },
+  "frontend/.agents/skills/ui-styling/scripts/tests/test_shadcn_add.py": {
+    "mtime": 1784544134.4372969,
+    "seen": 1794134503.3640153,
+    "ast_hash": "b988db86bf66d891a0d21baa71c6d27a",
+    "semantic_hash": "b988db86bf66d891a0d21baa71c6d27a"
+  },
+  "frontend/.agents/skills/ui-styling/scripts/tests/test_tailwind_config_gen.py": {
+    "mtime": 1784544134.4362261,
+    "seen": 1794134503.3640182,
+    "ast_hash": "f5d99288827b293f4b6fdb86b8b56229",
+    "semantic_hash": "f5d99288827b293f4b6fdb86b8b56229"
+  },
+  "frontend/.agents/skills/ui-ux-pro-max/scripts/core.py": {
+    "mtime": 1784544134.0825207,
+    "seen": 1794134503.364021,
+    "ast_hash": "c81307355b3c2ba9fc8cbadcf5cddebd",
+    "semantic_hash": "c81307355b3c2ba9fc8cbadcf5cddebd"
+  },
+  "frontend/.agents/skills/ui-ux-pro-max/scripts/design_system.py": {
+    "mtime": 1784544134.0790298,
+    "seen": 1794134503.3640242,
+    "ast_hash": "ab69d000f69bad6c1cc3ae0826574f8d",
+    "semantic_hash": "ab69d000f69bad6c1cc3ae0826574f8d"
+  },
+  "frontend/.agents/skills/ui-ux-pro-max/scripts/search.py": {
+    "mtime": 1784544134.0820081,
+    "seen": 1794134503.3640268,
+    "ast_hash": "63d4d793a72499b6daf7c506d2eeb475",
+    "semantic_hash": "63d4d793a72499b6daf7c506d2eeb475"
+  },
+  "frontend/.oxlintrc.json": {
+    "mtime": 1784094911.6588295,
+    "seen": 1794134503.3640296,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": "029f4905006c1fffd96bc863e2d98d3e"
+  },
+  "frontend/package.json": {
+    "mtime": 1784095727.9312801,
+    "seen": 1794134503.3640327,
+    "ast_hash": "05131b26a3ef138efd55802169a54610",
+    "semantic_hash": "05131b26a3ef138efd55802169a54610"
+  },
+  "frontend/postcss.config.js": {
+    "mtime": 1784095730.8786192,
+    "seen": 1794134503.3640356,
+    "ast_hash": "c1ee9ce6a4fe04105dbf8e619390df5e",
+    "semantic_hash": "c1ee9ce6a4fe04105dbf8e619390df5e"
+  },
+  "frontend/src/App.tsx": {
+    "mtime": 1784480603.6051269,
+    "seen": 1794134503.3640385,
+    "ast_hash": "9a8f164709165aa10b9571188c20d668",
+    "semantic_hash": "9a8f164709165aa10b9571188c20d668"
+  },
+  "frontend/src/app/layouts/DashboardLayout.tsx": {
+    "mtime": 1784568871.0378013,
+    "seen": 1794134503.3640413,
+    "ast_hash": "1d3f3b302d5dbea855e2cd2ebcb44bc2",
+    "semantic_hash": "1d3f3b302d5dbea855e2cd2ebcb44bc2"
+  },
+  "frontend/src/components/shared/CommandPalette.tsx": {
+    "mtime": 1784095654.8948965,
+    "seen": 1794134503.3640442,
+    "ast_hash": "650927a033da1aaa6fad3cbd02c2ecd0",
+    "semantic_hash": "650927a033da1aaa6fad3cbd02c2ecd0"
+  },
+  "frontend/src/components/ui/badge.tsx": {
+    "mtime": 1784095355.4841475,
+    "seen": 1794134503.364047,
+    "ast_hash": "a0f4fef211673b8d3801941e7e34b2d3",
+    "semantic_hash": "a0f4fef211673b8d3801941e7e34b2d3"
+  },
+  "frontend/src/components/ui/card.tsx": {
+    "mtime": 1784095359.8409965,
+    "seen": 1794134503.36405,
+    "ast_hash": "61b8491231bffa2ecf580faf178d0612",
+    "semantic_hash": "61b8491231bffa2ecf580faf178d0612"
+  },
+  "frontend/src/components/ui/dialog.tsx": {
+    "mtime": 1784095347.186421,
+    "seen": 1794134503.3640528,
+    "ast_hash": "609e49a5f4b3e50ebed62730e6d0883d",
+    "semantic_hash": "609e49a5f4b3e50ebed62730e6d0883d"
+  },
+  "frontend/src/components/ui/toast.tsx": {
+    "mtime": 1784095340.0239556,
+    "seen": 1794134503.3640554,
+    "ast_hash": "6e0ddc8af17f1d4caa65f31ac32bc459",
+    "semantic_hash": "6e0ddc8af17f1d4caa65f31ac32bc459"
+  },
+  "frontend/src/features/activity/pages/ActivityPage.tsx": {
+    "mtime": 1784095660.6749213,
+    "seen": 1794134503.3640583,
+    "ast_hash": "2f0a5058ddc65b2462d6b0a1bf9f5089",
+    "semantic_hash": "2f0a5058ddc65b2462d6b0a1bf9f5089"
+  },
+  "frontend/src/features/auth/pages/LoginPage.tsx": {
+    "mtime": 1784522917.1334996,
+    "seen": 1794134503.364061,
+    "ast_hash": "76eeb90e6775c7281c8fe4c93d7d04b5",
+    "semantic_hash": "76eeb90e6775c7281c8fe4c93d7d04b5"
+  },
+  "frontend/src/features/auth/pages/RegisterPage.tsx": {
+    "mtime": 1784480598.2884212,
+    "seen": 1794134503.364064,
+    "ast_hash": "a4ed950099bd992d2e819e90d096969f",
+    "semantic_hash": "a4ed950099bd992d2e819e90d096969f"
+  },
+  "frontend/src/features/dashboard/pages/DashboardPage.tsx": {
+    "mtime": 1784568871.0378013,
+    "seen": 1794134503.3640668,
+    "ast_hash": "9197d477efbd0c0749c6f2622bc3975c",
+    "semantic_hash": "9197d477efbd0c0749c6f2622bc3975c"
+  },
+  "frontend/src/features/templates/pages/TemplatesPage.tsx": {
+    "mtime": 1784568871.0378013,
+    "seen": 1794134503.3640697,
+    "ast_hash": "75dfdb0b2f0cab60ddf25452c1ed2d88",
+    "semantic_hash": "75dfdb0b2f0cab60ddf25452c1ed2d88"
+  },
+  "frontend/src/features/workspace-builder/pages/CreateWorkspacePage.tsx": {
+    "mtime": 1784552910.8378222,
+    "seen": 1794134503.3640726,
+    "ast_hash": "6351b00b63f3f97ab498d61ac2f6afcd",
+    "semantic_hash": "6351b00b63f3f97ab498d61ac2f6afcd"
+  },
+  "frontend/src/features/workspaces/pages/WorkspaceDetailsPage.tsx": {
+    "mtime": 1784544841.9345107,
+    "seen": 1794134503.3640752,
+    "ast_hash": "8f52166308ae944a2988dc7ab40c1a6f",
+    "semantic_hash": "8f52166308ae944a2988dc7ab40c1a6f"
+  },
+  "frontend/src/features/workspaces/pages/WorkspaceIdePage.tsx": {
+    "mtime": 1784095612.5747397,
+    "seen": 1794134503.364078,
+    "ast_hash": "4e3c00b40449b5b8fdeaec00a96a9fa7",
+    "semantic_hash": "4e3c00b40449b5b8fdeaec00a96a9fa7"
+  },
+  "frontend/src/features/workspaces/pages/WorkspacesPage.tsx": {
+    "mtime": 1784568871.0378013,
+    "seen": 1794134503.364081,
+    "ast_hash": "de709f42d0a529c513d411192648161f",
+    "semantic_hash": "de709f42d0a529c513d411192648161f"
+  },
+  "frontend/src/main.tsx": {
+    "mtime": 1784094911.6617782,
+    "seen": 1794134503.3640838,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": "787e5a07efeb2bf6209d5937195f2f68"
+  },
+  "frontend/src/services/api/index.ts": {
+    "mtime": 1784552886.8891847,
+    "seen": 1794134503.3640869,
+    "ast_hash": "abeadbba4f8a9a07a7da3951fd1b60a4",
+    "semantic_hash": "abeadbba4f8a9a07a7da3951fd1b60a4"
+  },
+  "frontend/src/services/api/mockData.ts": {
+    "mtime": 1784095628.6414604,
+    "seen": 1794134503.3640895,
+    "ast_hash": "0942749a654983c9a0325bc7a1306fd8",
+    "semantic_hash": "0942749a654983c9a0325bc7a1306fd8"
+  },
+  "frontend/src/services/api/packagesData.ts": {
+    "mtime": 1784095553.8412693,
+    "seen": 1794134503.3640924,
+    "ast_hash": "a3354a04280fd18d39a4e9c68ba25ff8",
+    "semantic_hash": "a3354a04280fd18d39a4e9c68ba25ff8"
+  },
+  "frontend/src/stores/auth.ts": {
+    "mtime": 1784480508.357773,
+    "seen": 1794134503.3640952,
+    "ast_hash": "812c1039f8b8ea88f7be139df9c27657",
+    "semantic_hash": "812c1039f8b8ea88f7be139df9c27657"
+  },
+  "frontend/src/stores/theme.ts": {
+    "mtime": 1784095314.8735094,
+    "seen": 1794134503.364098,
+    "ast_hash": "f0f495078f6a94632e9a352d8af96863",
+    "semantic_hash": "f0f495078f6a94632e9a352d8af96863"
+  },
+  "frontend/src/stores/workspaceBuilder.ts": {
+    "mtime": 1784544875.4162185,
+    "seen": 1794134503.364101,
+    "ast_hash": "b905fa964fc5bfe16f1ba2cae0de6f1d",
+    "semantic_hash": "b905fa964fc5bfe16f1ba2cae0de6f1d"
+  },
+  "frontend/src/types/index.ts": {
+    "mtime": 1784552875.28906,
+    "seen": 1794134503.3641038,
+    "ast_hash": "a9d469a660a3ea673ead84fcca26d501",
+    "semantic_hash": "a9d469a660a3ea673ead84fcca26d501"
+  },
+  "frontend/tailwind.config.js": {
+    "mtime": 1784568871.0772915,
+    "seen": 1794134503.3641064,
+    "ast_hash": "c1bc2ea1cef1c35a514f632d19eb8710",
+    "semantic_hash": "c1bc2ea1cef1c35a514f632d19eb8710"
+  },
+  "frontend/tsconfig.app.json": {
+    "mtime": 1784094911.6619318,
+    "seen": 1794134503.3641095,
+    "ast_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a",
+    "semantic_hash": "5f2dafd737dea8a4ddcbb10f5113ac5a"
+  },
+  "frontend/tsconfig.json": {
+    "mtime": 1784094911.6620798,
+    "seen": 1794134503.3641124,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": "a3d39fa780ebff65444de257f291ce6c"
+  },
+  "frontend/tsconfig.node.json": {
+    "mtime": 1784094911.6622312,
+    "seen": 1794134503.3641155,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": "f9cb81ddcea69ffdab672fc8c48dca66"
+  },
+  "frontend/vite.config.ts": {
+    "mtime": 1784094911.6623907,
+    "seen": 1794134503.3641183,
+    "ast_hash": "88439104b3c207f17d33ef3160e3b080",
+    "semantic_hash": "88439104b3c207f17d33ef3160e3b080"
+  },
+  "image_builder/package.json": {
+    "mtime": 1785042877.7433255,
+    "seen": 1794134503.3641212,
+    "ast_hash": "3b7f5019ca9537c577a08132fb5aad29",
+    "semantic_hash": "3b7f5019ca9537c577a08132fb5aad29"
+  },
+  "image_builder/push-job.js": {
+    "mtime": 1784705422.5280302,
+    "seen": 1794134503.3641238,
+    "ast_hash": "28f3c4451549f37b7d860a09c709d48b",
+    "semantic_hash": "28f3c4451549f37b7d860a09c709d48b"
+  },
+  "image_builder/scripts/test-e2e.js": {
+    "mtime": 1785043649.6791825,
+    "seen": 1794134503.3641267,
+    "ast_hash": "3fc1940b78482fd58421a9237e3e0565",
+    "semantic_hash": "3fc1940b78482fd58421a9237e3e0565"
+  },
+  "image_builder/src/builder.js": {
+    "mtime": 1785045777.68386,
+    "seen": 1794134503.3641295,
+    "ast_hash": "bda7b640fd36f77f77ea762c254f549a",
+    "semantic_hash": "bda7b640fd36f77f77ea762c254f549a"
+  },
+  "image_builder/src/config.js": {
+    "mtime": 1785045771.6671412,
+    "seen": 1794134503.3641324,
+    "ast_hash": "057e8fcb1b31db852da5090a4e200548",
+    "semantic_hash": "057e8fcb1b31db852da5090a4e200548"
+  },
+  "image_builder/src/controllers/workspaceController.js": {
+    "mtime": 1785043268.1542013,
+    "seen": 1794134503.3641355,
+    "ast_hash": "02ab56a5248a4606c63dc83130cc8bb0",
+    "semantic_hash": "02ab56a5248a4606c63dc83130cc8bb0"
+  },
+  "image_builder/src/db/db.js": {
+    "mtime": 1785043192.2667172,
+    "seen": 1794134503.3641381,
+    "ast_hash": "8152c1bfdcdf21ea8cb9aff20879dc64",
+    "semantic_hash": "8152c1bfdcdf21ea8cb9aff20879dc64"
+  },
+  "image_builder/src/flakeGenerator.js": {
+    "mtime": 1785057396.0162392,
+    "seen": 1794134503.3641412,
+    "ast_hash": "ab7037337c4d3bc278170ef1ad9736e9",
+    "semantic_hash": "ab7037337c4d3bc278170ef1ad9736e9"
+  },
+  "image_builder/src/logger.js": {
+    "mtime": 1784705390.7519252,
+    "seen": 1794134503.364144,
+    "ast_hash": "f4848551b1e96d8d35f92ad9f6c677b1",
+    "semantic_hash": "f4848551b1e96d8d35f92ad9f6c677b1"
+  },
+  "image_builder/src/metrics.js": {
+    "mtime": 1784705394.4177759,
+    "seen": 1794134503.364147,
+    "ast_hash": "f1d7a8b282483ce09672b4fb1f7407d2",
+    "semantic_hash": "f1d7a8b282483ce09672b4fb1f7407d2"
+  },
+  "image_builder/src/middleware/authMiddleware.js": {
+    "mtime": 1785043211.5902588,
+    "seen": 1794134503.3641498,
+    "ast_hash": "52ba84f44f6e21c6bc5254aedd2a5f19",
+    "semantic_hash": "52ba84f44f6e21c6bc5254aedd2a5f19"
+  },
+  "image_builder/src/queue.js": {
+    "mtime": 1785043395.5022392,
+    "seen": 1794134503.364153,
+    "ast_hash": "874fde79dffc148ed3cd549758f526a0",
+    "semantic_hash": "874fde79dffc148ed3cd549758f526a0"
+  },
+  "image_builder/src/repositories/workspaceRepository.js": {
+    "mtime": 1785043195.6667538,
+    "seen": 1794134503.3641555,
+    "ast_hash": "123d8eac20e50b6c60c8f8be4defd699",
+    "semantic_hash": "123d8eac20e50b6c60c8f8be4defd699"
+  },
+  "image_builder/src/security/jwtService.js": {
+    "mtime": 1785043175.7832062,
+    "seen": 1794134503.3641584,
+    "ast_hash": "8fa6b30e21a9452c4af43c471d709b80",
+    "semantic_hash": "8fa6b30e21a9452c4af43c471d709b80"
+  },
+  "image_builder/src/server.js": {
+    "mtime": 1785043272.727584,
+    "seen": 1794134503.3641613,
+    "ast_hash": "591fa7d8808eb3d5c408ca2e5beffd80",
+    "semantic_hash": "591fa7d8808eb3d5c408ca2e5beffd80"
+  },
+  "image_builder/src/services/workspaceService.js": {
+    "mtime": 1785043215.3802996,
+    "seen": 1794134503.364164,
+    "ast_hash": "0b5b09312b53d33825a5679d5913f1fa",
+    "semantic_hash": "0b5b09312b53d33825a5679d5913f1fa"
+  },
+  "image_builder/src/validator.js": {
+    "mtime": 1784705399.2433605,
+    "seen": 1794134503.364167,
+    "ast_hash": "a0199a7a256aab6218e0aeee2bd797df",
+    "semantic_hash": "a0199a7a256aab6218e0aeee2bd797df"
+  },
+  "image_builder/src/worker-standalone.js": {
+    "mtime": 1785043402.432314,
+    "seen": 1794134503.36417,
+    "ast_hash": "99e9cf22119dde36199ef69f55e21368",
+    "semantic_hash": "99e9cf22119dde36199ef69f55e21368"
+  },
+  "image_builder/src/worker.js": {
+    "mtime": 1785045781.050556,
+    "seen": 1794134503.3641727,
+    "ast_hash": "f78761c7d0a61048f811070a0d808d26",
+    "semantic_hash": "f78761c7d0a61048f811070a0d808d26"
+  },
+  "image_builder/tests/authMiddleware.test.js": {
+    "mtime": 1785043206.013532,
+    "seen": 1794134503.3641756,
+    "ast_hash": "7750328b9e9b8da8ccaf208a7e1011bc",
+    "semantic_hash": "7750328b9e9b8da8ccaf208a7e1011bc"
+  },
+  "image_builder/tests/flakeGenerator.test.js": {
+    "mtime": 1784705611.855212,
+    "seen": 1794134503.3641784,
+    "ast_hash": "49ebce10ac1b979158ce19f3ff719f31",
+    "semantic_hash": "49ebce10ac1b979158ce19f3ff719f31"
+  },
+  "image_builder/tests/integration.test.js": {
+    "mtime": 1785045786.2539346,
+    "seen": 1794134503.3641815,
+    "ast_hash": "0971ef2b7073be86c0435aafaa4cac11",
+    "semantic_hash": "0971ef2b7073be86c0435aafaa4cac11"
+  },
+  "image_builder/tests/jwtService.test.js": {
+    "mtime": 1785043170.4498155,
+    "seen": 1794134503.3641844,
+    "ast_hash": "225ecde0f99e58e9fe962b6538407a7b",
+    "semantic_hash": "225ecde0f99e58e9fe962b6538407a7b"
+  },
+  "image_builder/tests/metrics.test.js": {
+    "mtime": 1784705615.6023655,
+    "seen": 1794134503.3641872,
+    "ast_hash": "9c02cda24a20dd868dffe12ce34dc4e1",
+    "semantic_hash": "9c02cda24a20dd868dffe12ce34dc4e1"
+  },
+  "image_builder/tests/validator.test.js": {
+    "mtime": 1784705608.3045375,
+    "seen": 1794134503.36419,
+    "ast_hash": "6ea1a160c18108a091ff919d1432c12c",
+    "semantic_hash": "6ea1a160c18108a091ff919d1432c12c"
+  },
+  "image_builder/tests/worker.test.js": {
+    "mtime": 1785045783.8772473,
+    "seen": 1794134503.364193,
+    "ast_hash": "5cc9e59d1c9f11409b1bcf6f875e83af",
+    "semantic_hash": "5cc9e59d1c9f11409b1bcf6f875e83af"
+  },
+  "image_builder/tests/workspaceController.test.js": {
+    "mtime": 1785043265.3108373,
+    "seen": 1794134503.3641958,
+    "ast_hash": "e288ffac403a80b9eb3392b2fecfcd14",
+    "semantic_hash": "e288ffac403a80b9eb3392b2fecfcd14"
+  },
+  "image_builder/tests/workspaceRepository.test.js": {
+    "mtime": 1785043189.3800194,
+    "seen": 1794134503.3641987,
+    "ast_hash": "ee6514118def70f1c8a241242384c609",
+    "semantic_hash": "ee6514118def70f1c8a241242384c609"
+  },
+  "image_builder/tests/workspaceService.test.js": {
+    "mtime": 1785043209.2268999,
+    "seen": 1794134503.3642018,
+    "ast_hash": "69ef7a42b3c95404be79d43f0241eee7",
+    "semantic_hash": "69ef7a42b3c95404be79d43f0241eee7"
+  },
+  "package_populate_job/worker.py": {
+    "mtime": 1784443740.5231962,
+    "seen": 1794134503.3642046,
+    "ast_hash": "9a7a65aced2590b1f2172e93a14a87ec",
+    "semantic_hash": "9a7a65aced2590b1f2172e93a14a87ec"
+  },
+  "package_populate_job/worker/__init__.py": {
+    "mtime": 1784443696.0549488,
+    "seen": 1794134503.3642073,
+    "ast_hash": "9d03f4798fbefbe0241fc630388488de",
+    "semantic_hash": "9d03f4798fbefbe0241fc630388488de"
+  },
+  "package_populate_job/worker/catalogue.py": {
+    "mtime": 1784455104.0530827,
+    "seen": 1794134503.3642101,
+    "ast_hash": "1a3d041320d849b8b7c1baffd793a798",
+    "semantic_hash": "1a3d041320d849b8b7c1baffd793a798"
+  },
+  "package_populate_job/worker/db.py": {
+    "mtime": 1784541736.4632425,
+    "seen": 1794134503.364213,
+    "ast_hash": "dd7c33dd8d6ec3033054594cb98a984b",
+    "semantic_hash": "dd7c33dd8d6ec3033054594cb98a984b"
+  },
+  "package_populate_job/worker/filter.py": {
+    "mtime": 1784456071.2291563,
+    "seen": 1794134503.364216,
+    "ast_hash": "31c0252dc44390a3fd0ba67158004aec",
+    "semantic_hash": "31c0252dc44390a3fd0ba67158004aec"
+  },
+  "package_populate_job/worker/main.py": {
+    "mtime": 1784443735.38525,
+    "seen": 1794134503.364219,
+    "ast_hash": "60830a9d3403597be6c1d56e653ad867",
+    "semantic_hash": "60830a9d3403597be6c1d56e653ad867"
+  },
+  "package_populate_job/worker/runner.py": {
+    "mtime": 1784443707.1283665,
+    "seen": 1794134503.3642218,
+    "ast_hash": "455256a6bea9a8616c78b877f02eb500",
+    "semantic_hash": "455256a6bea9a8616c78b877f02eb500"
+  },
+  "router-service/package.json": {
+    "mtime": 1783491858.5262847,
+    "seen": 1794134503.3642244,
+    "ast_hash": "bc63b9a284a2ff4f0c96abcdb4b402d1",
+    "semantic_hash": "bc63b9a284a2ff4f0c96abcdb4b402d1"
+  },
+  "router-service/src/app.js": {
+    "mtime": 1783681777.6162786,
+    "seen": 1794134503.3642273,
+    "ast_hash": "3a57068bc61f16376a309a7d6de8017e",
+    "semantic_hash": "3a57068bc61f16376a309a7d6de8017e"
+  },
+  "router-service/src/config/redis.js": {
+    "mtime": 1783665925.2669141,
+    "seen": 1794134503.3642302,
+    "ast_hash": "26ec4fd156790d108d00a816af02f13a",
+    "semantic_hash": "26ec4fd156790d108d00a816af02f13a"
+  },
+  "router-service/src/services/proxy.js": {
+    "mtime": 1783675187.026482,
+    "seen": 1794134503.3642333,
+    "ast_hash": "644dead0b66a3175b62e57d4173fa5b6",
+    "semantic_hash": "644dead0b66a3175b62e57d4173fa5b6"
+  },
+  "router-service/src/utils/hostParser.js": {
+    "mtime": 1783620856.9491937,
+    "seen": 1794134503.364236,
+    "ast_hash": "b8cef3bc758542657b2c4548c9a3d3df",
+    "semantic_hash": "b8cef3bc758542657b2c4548c9a3d3df"
+  },
+  "skills-lock.json": {
+    "mtime": 1788236449.156628,
+    "seen": 1794134503.3642387,
+    "ast_hash": "7015184d50b35b5fd9a50f24f2079c0d",
+    "semantic_hash": "7015184d50b35b5fd9a50f24f2079c0d"
+  },
+  "workspace-proxy/package.json": {
+    "mtime": 1783350749.2156706,
+    "seen": 1794134503.3642416,
+    "ast_hash": "fc826f85d8323fdda4b43934a890138c",
+    "semantic_hash": "fc826f85d8323fdda4b43934a890138c"
+  },
+  "workspace-proxy/server.js": {
+    "mtime": 1784041545.5057497,
+    "seen": 1794134503.3642447,
+    "ast_hash": "28a6f2aef4ed5a657f8ea8de9e9af0ff",
+    "semantic_hash": "28a6f2aef4ed5a657f8ea8de9e9af0ff"
+  },
+  "workspace_service/package.json": {
+    "mtime": 1784041605.3927252,
+    "seen": 1794134503.3642476,
+    "ast_hash": "40cdfdeaa50cc89746cee3207e4098f7",
+    "semantic_hash": "40cdfdeaa50cc89746cee3207e4098f7"
+  },
+  "workspace_service/src/app.js": {
+    "mtime": 1784041662.1980286,
+    "seen": 1794134503.3642507,
+    "ast_hash": "21c9c542ef72a0dc8719b9102a6899bd",
+    "semantic_hash": "21c9c542ef72a0dc8719b9102a6899bd"
+  },
+  "workspace_service/src/config/kubernetes.js": {
+    "mtime": 1784041620.1605365,
+    "seen": 1794134503.3642535,
+    "ast_hash": "628dac905803661fbd77f5cf28620783",
+    "semantic_hash": "628dac905803661fbd77f5cf28620783"
+  },
+  "workspace_service/src/config/redis.js": {
+    "mtime": 1784041616.2191546,
+    "seen": 1794134503.3642561,
+    "ast_hash": "5ba5460b3fdd412ba1d3e62c29d09cee",
+    "semantic_hash": "5ba5460b3fdd412ba1d3e62c29d09cee"
+  },
+  "workspace_service/src/db/database.js": {
+    "mtime": 1785057566.487911,
+    "seen": 1794134503.364259,
+    "ast_hash": "f9757fbee79191cf4503ccff9215f313",
+    "semantic_hash": "f9757fbee79191cf4503ccff9215f313"
+  },
+  "workspace_service/src/jobs/idle-workspace.job.js": {
+    "mtime": 1784041654.9725723,
+    "seen": 1794134503.3642619,
+    "ast_hash": "b3e8c60639166159cadeed6641583b95",
+    "semantic_hash": "b3e8c60639166159cadeed6641583b95"
+  },
+  "workspace_service/src/routes/workspace.routes.js": {
+    "mtime": 1785057571.9212976,
+    "seen": 1794134503.364265,
+    "ast_hash": "e6de587dd986663a41b800eae1171bfc",
+    "semantic_hash": "e6de587dd986663a41b800eae1171bfc"
+  },
+  "workspace_service/src/services/kubernetes.service.js": {
+    "mtime": 1785057591.49149,
+    "seen": 1794134503.364268,
+    "ast_hash": "0e0b5ff431d73115981c17d971b7035d",
+    "semantic_hash": "0e0b5ff431d73115981c17d971b7035d"
+  },
+  "workspace_service/src/services/workspace.service.js": {
+    "mtime": 1785057586.0881035,
+    "seen": 1794134503.364271,
+    "ast_hash": "8fee5a99d24e257bddd80942f30c5dd2",
+    "semantic_hash": "8fee5a99d24e257bddd80942f30c5dd2"
+  },
+  "workspace_service/src/utils/logger.js": {
+    "mtime": 1784041612.035814,
+    "seen": 1794134503.3642735,
+    "ast_hash": "8edb5fde1243dd029ee0587a46055ef6",
+    "semantic_hash": "8edb5fde1243dd029ee0587a46055ef6"
+  }
+}

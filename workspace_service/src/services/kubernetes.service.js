@@ -39,7 +39,7 @@ export async function createPVC(pvcName, namespace) {
 /**
  * Create a workspace Pod
  */
-export async function createPod(podName, pvcName, labelType, namespace) {
+export async function createPod(podName, pvcName, labelType, namespace, config = {}) {
   const pod = loadTemplate('pod.yaml');
   pod.metadata.name = podName;
   pod.metadata.namespace = namespace;
@@ -53,7 +53,90 @@ export async function createPod(podName, pvcName, labelType, namespace) {
     }
   }
 
-  logger.info(`Kubernetes: Creating Pod "${podName}" in namespace "${namespace}" using PVC "${pvcName}"`, { podName, pvcName, labelType, namespace });
+  // Customize container specs if workspace container exists
+  if (pod.spec && Array.isArray(pod.spec.containers)) {
+    const container = pod.spec.containers.find((c) => c.name === 'workspace');
+    if (container) {
+      if (config.image) {
+        container.image = config.image;
+      }
+
+      // Compute & Storage resources
+      if (config.cpu || config.memory) {
+        container.resources = container.resources || {};
+        container.resources.requests = container.resources.requests || {};
+        container.resources.limits = container.resources.limits || {};
+
+        if (config.cpu) {
+          const reqCpu = String(config.cpu).replace(/[^0-9.]/g, '') || config.cpu;
+          container.resources.requests.cpu = reqCpu;
+          container.resources.limits.cpu = reqCpu;
+        }
+
+        if (config.memory) {
+          let mem = String(config.memory);
+          if (!mem.endsWith('Gi') && !mem.endsWith('Mi') && !mem.endsWith('G') && !mem.endsWith('M')) {
+            mem = `${mem}Gi`;
+          }
+          container.resources.requests.memory = mem;
+          container.resources.limits.memory = mem;
+        }
+      }
+
+      // GPU setup
+      if (config.gpu) {
+        try {
+          const gpuInfo = typeof config.gpu === 'string' ? JSON.parse(config.gpu) : config.gpu;
+          if (gpuInfo && gpuInfo.count) {
+            container.resources = container.resources || {};
+            container.resources.limits = container.resources.limits || {};
+            container.resources.limits['nvidia.com/gpu'] = String(gpuInfo.count);
+          }
+        } catch (e) {
+          logger.warn(`Error parsing GPU config for pod "${podName}": ${e.message}`);
+        }
+      }
+
+      // Environment Variables
+      if (config.envVariables) {
+        try {
+          const envList = typeof config.envVariables === 'string' ? JSON.parse(config.envVariables) : config.envVariables;
+          if (Array.isArray(envList) && envList.length > 0) {
+            container.env = container.env || [];
+            envList.forEach((e) => {
+              const name = e.name || e.key;
+              const value = e.value || '';
+              if (name) {
+                container.env.push({ name, value: String(value) });
+              }
+            });
+          }
+        } catch (e) {
+          logger.warn(`Error parsing envVariables for pod "${podName}": ${e.message}`);
+        }
+      }
+
+      // Exposed Ports
+      if (config.ports) {
+        try {
+          const portList = typeof config.ports === 'string' ? JSON.parse(config.ports) : config.ports;
+          if (Array.isArray(portList) && portList.length > 0) {
+            container.ports = container.ports || [];
+            portList.forEach((p) => {
+              const portNum = typeof p === 'object' ? parseInt(p.port || p.containerPort, 10) : parseInt(p, 10);
+              if (!isNaN(portNum) && !container.ports.some((cp) => cp.containerPort === portNum)) {
+                container.ports.push({ containerPort: portNum });
+              }
+            });
+          }
+        } catch (e) {
+          logger.warn(`Error parsing ports for pod "${podName}": ${e.message}`);
+        }
+      }
+    }
+  }
+
+  logger.info(`Kubernetes: Creating Pod "${podName}" in namespace "${namespace}" using PVC "${pvcName}" (image: ${config.image || 'default'})`, { podName, pvcName, labelType, namespace });
   return k8sApi.createNamespacedPod(namespace, pod);
 }
 

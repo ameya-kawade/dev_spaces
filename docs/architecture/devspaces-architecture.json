@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Dev Spaces Platform Architecture",
+    "output": "devspaces-architecture.html",
+    "animation": "trace",
+    "quality_profile": "showcase",
+    "views": [
+      {
+        "id": "ingress-flow",
+        "label": "Ingress & Dev Routing",
+        "focus": [
+          "browser",
+          "gateway",
+          "router",
+          "redis",
+          "sidecar",
+          "ide"
+        ],
+        "note": "Trace external browser traffic through the central router into in-pod OpenVSCode and dev servers."
+      },
+      {
+        "id": "control-plane",
+        "label": "Control Plane & Images",
+        "focus": [
+          "browser",
+          "frontend",
+          "backend",
+          "db",
+          "ws_manager",
+          "img_builder",
+          "redis"
+        ],
+        "note": "Follow workspace configuration, metadata persistence, and asynchronous Nix OCI image builds."
+      },
+      {
+        "id": "lifecycle-reaper",
+        "label": "Idle Reaper & Storage",
+        "focus": [
+          "ws_manager",
+          "redis",
+          "sidecar",
+          "ide",
+          "storage"
+        ],
+        "note": "Observe passive activity monitoring via sidecar, idle auto-suspension, and PVC data durability."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "browser",
+      "type": "external",
+      "label": "Developer Browser",
+      "sublabel": "UI & *.workspace.local",
+      "pos": [
+        40,
+        270
+      ],
+      "size": [
+        130,
+        60
+      ]
+    },
+    {
+      "id": "frontend",
+      "type": "frontend",
+      "brand": "react",
+      "label": "Frontend Web App",
+      "sublabel": "React 19 + Monaco",
+      "pos": [
+        290,
+        100
+      ],
+      "size": [
+        140,
+        60
+      ]
+    },
+    {
+      "id": "backend",
+      "type": "backend",
+      "brand": "node-js",
+      "label": "Backend Gateway",
+      "sublabel": "Express :4000 (Auth/API)",
+      "pos": [
+        560,
+        100
+      ],
+      "size": [
+        150,
+        60
+      ]
+    },
+    {
+      "id": "db",
+      "type": "database",
+      "brand": "sqlite",
+      "label": "SQLite Metadata",
+      "sublabel": "dev_spaces & packages",
+      "pos": [
+        830,
+        100
+      ],
+      "size": [
+        145,
+        60
+      ]
+    },
+    {
+      "id": "gateway",
+      "type": "cloud",
+      "brand": "kubernetes",
+      "label": "K8s Gateway API",
+      "sublabel": "MetalLB LoadBalancer",
+      "pos": [
+        290,
+        270
+      ],
+      "size": [
+        140,
+        60
+      ]
+    },
+    {
+      "id": "router",
+      "type": "backend",
+      "brand": "node-js",
+      "label": "Workspace Router",
+      "sublabel": "router-service :8080",
+      "pos": [
+        560,
+        270
+      ],
+      "size": [
+        150,
+        60
+      ]
+    },
+    {
+      "id": "redis",
+      "type": "database",
+      "brand": "redis",
+      "label": "Redis Store",
+      "sublabel": "Route Table & BullMQ",
+      "pos": [
+        830,
+        270
+      ],
+      "size": [
+        145,
+        60
+      ]
+    },
+    {
+      "id": "img_builder",
+      "type": "backend",
+      "brand": "docker",
+      "label": "OCI Image Builder",
+      "sublabel": "Nix Flake Worker",
+      "pos": [
+        1090,
+        100
+      ],
+      "size": [
+        145,
+        60
+      ]
+    },
+    {
+      "id": "ws_manager",
+      "type": "backend",
+      "brand": "kubernetes",
+      "label": "Workspace Manager",
+      "sublabel": "workspace_service :3000",
+      "pos": [
+        1090,
+        270
+      ],
+      "size": [
+        155,
+        60
+      ]
+    },
+    {
+      "id": "sidecar",
+      "type": "security",
+      "brand": "node-js",
+      "label": "workspace-proxy",
+      "sublabel": "In-Pod Proxy :8080",
+      "pos": [
+        560,
+        460
+      ],
+      "size": [
+        150,
+        60
+      ],
+      "tag": "Activity Tracker"
+    },
+    {
+      "id": "ide",
+      "type": "backend",
+      "label": "Workspace IDE",
+      "sublabel": "OpenVSCode + Dev Apps",
+      "pos": [
+        830,
+        460
+      ],
+      "size": [
+        155,
+        60
+      ],
+      "tag": ":3000 / :5173 / :8000"
+    },
+    {
+      "id": "storage",
+      "type": "cloud",
+      "label": "Persistent Volume",
+      "sublabel": "NFS PVC (10Gi)",
+      "pos": [
+        1090,
+        460
+      ],
+      "size": [
+        145,
+        60
+      ],
+      "tag": "Preserved on Idle"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Control Plane Services",
+      "wraps": [
+        "frontend",
+        "backend",
+        "db",
+        "img_builder"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Cluster Ingress & System (workspaces-system)",
+      "wraps": [
+        "gateway",
+        "router",
+        "redis",
+        "ws_manager"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Data Plane (workspaces namespace)",
+      "wraps": [
+        "sidecar",
+        "ide",
+        "storage"
+      ]
+    },
+    {
+      "kind": "security-group",
+      "label": "Workspace Pod (workspace-alice-pod)",
+      "wraps": [
+        "sidecar",
+        "ide"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "browser-frontend",
+      "from": "browser",
+      "to": "frontend",
+      "label": "HTTPS UI",
+      "fromSide": "top",
+      "toSide": "left"
+    },
+    {
+      "id": "browser-gateway",
+      "from": "browser",
+      "to": "gateway",
+      "label": "*.workspace.local",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "frontend-backend",
+      "from": "frontend",
+      "to": "backend",
+      "label": "REST API",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "backend-db",
+      "from": "backend",
+      "to": "db",
+      "label": "SQL queries",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "backend-redis",
+      "from": "backend",
+      "to": "redis",
+      "label": "enqueue build",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "img-redis",
+      "from": "img_builder",
+      "to": "redis",
+      "label": "consume BullMQ",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "gateway-router",
+      "from": "gateway",
+      "to": "router",
+      "label": "reverse proxy",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "router-redis",
+      "from": "router",
+      "to": "redis",
+      "label": "lookup route",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "router-sidecar",
+      "from": "router",
+      "to": "sidecar",
+      "label": "x-target-port",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelAt": [
+        635,
+        395
+      ]
+    },
+    {
+      "id": "sidecar-ide",
+      "from": "sidecar",
+      "to": "ide",
+      "label": "127.0.0.1:<port>",
+      "variant": "emphasis",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ide-storage",
+      "from": "ide",
+      "to": "storage",
+      "label": "mount /workspace",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "ws-redis",
+      "from": "ws_manager",
+      "to": "redis",
+      "label": "register route",
+      "fromSide": "left",
+      "toSide": "right"
+    },
+    {
+      "id": "ws-ide",
+      "from": "ws_manager",
+      "to": "ide",
+      "label": "reaper & lifecycle",
+      "variant": "dashed",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Ingress & Multi-Port Forwarding",
+      "items": [
+        "Gateway API / MetalLB directs *.workspace.local traffic into router-service",
+        "Router inspects subdomain port prefix and looks up target service in Redis",
+        "Injected x-target-port header routes traffic directly to OpenVSCode (:3000) or user app ports (:5173, :8000)"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Control Plane & Reproducible Toolchains",
+      "items": [
+        "Express API gateway manages users, plans, and Devfile YAML parsing",
+        "SQLite databases maintain workspace records and thousands of searchable Nix packages",
+        "Asynchronous BullMQ worker builds layered Nix OCI images without root privileges"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "In-Pod Sidecar & Idle Harvesting",
+      "items": [
+        "In-pod workspace-proxy passively tracks user activity timestamps from HTTP and WebSocket streams",
+        "Workspace Manager cron polls /lastactivity and auto-suspends inactive pods after timeout",
+        "Ephemeral compute is reclaimed while 10Gi NFS PersistentVolumeClaim remains preserved"
+      ]
+    }
+  ]
+}

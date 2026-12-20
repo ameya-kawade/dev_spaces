@@ -1,0 +1,13 @@
+curl -i -X POST http://workspacemanager/workspaces \
+  -H "Content-Type: application/json" \
+  -d '{
+    "username": "alice",
+    "workspaceName": "alice-ws",
+    "cpu": "2",
+    "memory": "4Gi"
+  }'
+
+
+curl -i -X DELETE http://workspacemanager/workspaces/alice-ws \
+  -H "Content-Type: application/json" \
+  -d '{"username": "alice"}'

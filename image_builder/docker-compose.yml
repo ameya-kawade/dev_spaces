@@ -15,7 +15,7 @@ services:
 
   backend-v2:
     build:
-      context: .
+      context: ../backend
       dockerfile: Dockerfile
     container_name: devspaces-backend-v2
     restart: unless-stopped

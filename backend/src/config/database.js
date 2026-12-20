@@ -139,13 +139,15 @@ function initializeSchema() {
         last_active_at DATETIME DEFAULT CURRENT_TIMESTAMP,
         node_info TEXT,
         uptime TEXT,
-        repository TEXT
+        repository TEXT,
+        image TEXT
       )
     `, (err) => {
       if (err) logger.error('Error creating workspaces table', { error: err.message });
       else {
-        // Ensure repository column exists for existing SQLite databases
+        // Ensure repository and image columns exist for existing SQLite databases
         db.run('ALTER TABLE workspaces ADD COLUMN repository TEXT', () => {});
+        db.run('ALTER TABLE workspaces ADD COLUMN image TEXT', () => {});
       }
     });
 
@@ -159,12 +161,16 @@ function initializeSchema() {
         cpu TEXT NOT NULL,
         memory TEXT NOT NULL,
         icon TEXT NOT NULL,
+        image TEXT,
         is_user_template INTEGER DEFAULT 0,
         username TEXT,
         last_updated DATETIME DEFAULT CURRENT_TIMESTAMP
       )
     `, (err) => {
       if (err) logger.error('Error creating templates table', { error: err.message });
+      else {
+        db.run('ALTER TABLE templates ADD COLUMN image TEXT', () => {});
+      }
     });
 
     // 4. Workspace Events Table
@@ -212,7 +218,8 @@ function initializeSchema() {
             ]),
             cpu: "2",
             memory: "4",
-            icon: "Cpu"
+            icon: "Cpu",
+            image: "localhost:5000/openvscode-python-dev:latest"
           },
           {
             id: "template-python",
@@ -227,7 +234,8 @@ function initializeSchema() {
             ]),
             cpu: "2",
             memory: "4",
-            icon: "Terminal"
+            icon: "Terminal",
+            image: "localhost:5000/openvscode-python-dev:latest"
           },
           {
             id: "template-fullstack",
@@ -243,7 +251,8 @@ function initializeSchema() {
             ]),
             cpu: "4",
             memory: "8",
-            icon: "Layers"
+            icon: "Layers",
+            image: "localhost:5000/openvscode-python-dev:latest"
           },
           {
             id: "template-minimal",
@@ -258,15 +267,16 @@ function initializeSchema() {
             ]),
             cpu: "1",
             memory: "2",
-            icon: "Terminal"
+            icon: "Terminal",
+            image: "localhost:5000/openvscode-python-dev:latest"
           }
         ];
 
         initialTemplates.forEach((t) => {
           db.run(
-            `INSERT INTO templates (id, name, description, packages, cpu, memory, icon, is_user_template)
-             VALUES (?, ?, ?, ?, ?, ?, ?, 0)`,
-            [t.id, t.name, t.description, t.packages, t.cpu, t.memory, t.icon]
+            `INSERT INTO templates (id, name, description, packages, cpu, memory, icon, is_user_template, image)
+             VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?)`,
+            [t.id, t.name, t.description, t.packages, t.cpu, t.memory, t.icon, t.image]
           );
         });
       }

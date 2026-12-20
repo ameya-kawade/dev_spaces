@@ -65,6 +65,12 @@ function createTable() {
         pvc_name TEXT NOT NULL,
         namespace TEXT NOT NULL,
         status TEXT NOT NULL,
+        image TEXT,
+        cpu TEXT,
+        memory TEXT,
+        gpu TEXT,
+        ports TEXT,
+        env_variables TEXT,
         created_at DATETIME DEFAULT CURRENT_TIMESTAMP
     )
   `, (err) => {
@@ -83,8 +89,8 @@ db.serialize(() => {
       logger.error('Error querying sqlite_master', { error: err.message });
       createTable();
     } else if (row) {
-      if (row.sql.includes('username TEXT NOT NULL UNIQUE') || !row.sql.includes('workspace_name TEXT NOT NULL UNIQUE')) {
-        logger.info('Old database schema detected (username was unique, or workspace_name was not unique). Recreating owned_workspaces table...');
+      if (row.sql.includes('username TEXT NOT NULL UNIQUE') || !row.sql.includes('workspace_name TEXT NOT NULL UNIQUE') || !row.sql.includes('image TEXT')) {
+        logger.info('Database schema migration/update detected. Recreating owned_workspaces table...');
         db.run("DROP TABLE owned_workspaces", (dropErr) => {
           if (dropErr) {
             logger.error('Error dropping old table', { error: dropErr.message });
@@ -102,11 +108,24 @@ db.serialize(() => {
 });
 
 export async function createWorkspaceRecord(workspace) {
-  const { username, workspaceName, podName, serviceName, pvName, pvcName, namespace, status } = workspace;
+  const {
+    username, workspaceName, podName, serviceName, pvName, pvcName, namespace, status,
+    image, cpu, memory, gpu, ports, envVariables
+  } = workspace;
+
+  const portsJson = typeof ports === 'string' ? ports : JSON.stringify(ports || []);
+  const envVariablesJson = typeof envVariables === 'string' ? envVariables : JSON.stringify(envVariables || []);
+  const gpuStr = gpu ? (typeof gpu === 'string' ? gpu : JSON.stringify(gpu)) : null;
+
   return run(
-    `INSERT INTO owned_workspaces (username, workspace_name, pod_name, service_name, pv_name, pvc_name, namespace, status)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
-    [username, workspaceName, podName, serviceName, pvName, pvcName, namespace, status]
+    `INSERT INTO owned_workspaces (
+      username, workspace_name, pod_name, service_name, pv_name, pvc_name, namespace, status,
+      image, cpu, memory, gpu, ports, env_variables
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    [
+      username, workspaceName, podName, serviceName, pvName, pvcName, namespace, status,
+      image || null, cpu || null, memory || null, gpuStr, portsJson, envVariablesJson
+    ]
   );
 }
 

@@ -31,7 +31,7 @@ router.post('/workspaces', async (req, res, next) => {
   }
 
   try {
-    const data = await createWorkspace(username, workspaceName);
+    const data = await createWorkspace(username, workspaceName, req.body);
     return res.status(201).json({
       success: true,
       message: 'Workspace created successfully',

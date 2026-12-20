@@ -14,6 +14,7 @@ function formatWorkspace(row) {
     description: row.description || '',
     tags: row.tags ? JSON.parse(row.tags) : [],
     status: row.status,
+    image: row.image || null,
     repository: row.repository ? JSON.parse(row.repository) : null,
     environment: {
       base: row.base_env,
@@ -366,8 +367,8 @@ router.post('/', authenticateJWT, async (req, res) => {
       `INSERT INTO workspaces (
         id, name, description, tags, username, status, base_env, packages, 
         cpu, memory, gpu, persistent, storage_size, storage_class, 
-        env_variables, ports, auto_stop_after, node_info, uptime, repository
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        env_variables, ports, auto_stop_after, node_info, uptime, repository, image
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
       [
         id, name, config.description || '', JSON.stringify(config.tags || []),
         username, 'creating', config.environment?.base || 'minimal-linux',
@@ -377,7 +378,8 @@ router.post('/', authenticateJWT, async (req, res) => {
         JSON.stringify(config.ports || []),
         config.lifecycle?.autoStopAfter || '30m',
         null, null,
-        config.repository ? JSON.stringify(config.repository) : null
+        config.repository ? JSON.stringify(config.repository) : null,
+        config.image || null
       ]
     );
 
@@ -399,7 +401,16 @@ router.post('/', authenticateJWT, async (req, res) => {
     fetch(`${WORKSPACE_MANAGER_URL}/workspaces`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ username, workspaceName: name })
+      body: JSON.stringify({
+        username,
+        workspaceName: name,
+        image: config.image || null,
+        cpu,
+        memory,
+        gpu: config.resources?.gpu || null,
+        ports: config.ports || [],
+        envVariables: config.environmentVariables || []
+      })
     })
       .then(async (response) => {
         const data = await response.json();
@@ -527,14 +538,15 @@ router.post('/from-template', authenticateJWT, async (req, res) => {
     const persistent = 1;
     const storageSize = template.storage_size || (dbPlan.storage ? (dbPlan.storage.includes('Gi') ? dbPlan.storage : `${dbPlan.storage}Gi`) : '10Gi');
     const storageClass = '';
+    const templateImage = template.image || 'localhost:5000/openvscode-python-dev:latest';
 
     // Insert workspace row using template configuration directly from database
     await run(
       `INSERT INTO workspaces (
         id, name, description, tags, username, status, base_env, packages, 
         cpu, memory, gpu, persistent, storage_size, storage_class, 
-        env_variables, ports, auto_stop_after, node_info, uptime, repository
-      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        env_variables, ports, auto_stop_after, node_info, uptime, repository, image
+      ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
       [
         id, name, description || template.description || '', JSON.stringify(tags || []),
         username, 'creating', baseEnv,
@@ -544,7 +556,8 @@ router.post('/from-template', authenticateJWT, async (req, res) => {
         JSON.stringify([]),
         '30m',
         null, null,
-        repository ? JSON.stringify(repository) : null
+        repository ? JSON.stringify(repository) : null,
+        templateImage
       ]
     );
 
@@ -559,13 +572,22 @@ router.post('/from-template', authenticateJWT, async (req, res) => {
       ]
     );
 
-    logger.info(`Orchestration: Requesting template workspace creation from Workspace Manager`, { name, templateId: targetTemplateId, username });
+    logger.info(`Orchestration: Requesting template workspace creation from Workspace Manager`, { name, templateId: targetTemplateId, username, image: templateImage });
 
     // Fire orchestration request to Workspace Manager
     fetch(`${WORKSPACE_MANAGER_URL}/workspaces`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ username, workspaceName: name })
+      body: JSON.stringify({
+        username,
+        workspaceName: name,
+        image: templateImage,
+        cpu,
+        memory,
+        gpu: null,
+        ports: [],
+        envVariables: []
+      })
     })
       .then(async (response) => {
         const data = await response.json();

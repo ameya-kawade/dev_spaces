@@ -1,6 +1,6 @@
 /**
  * Nix Flake Generator for Dev Spaces
- * Builds OCI image using dockerTools.buildLayeredImage
+ * Builds OCI image using dockerTools.buildLayeredImage with gitpod/openvscode-server as base image
  */
 
 function resolveLanguagePackage(language, languageVersion) {
@@ -38,18 +38,20 @@ export function generateFlake(jobData) {
 
   const langPkg = resolveLanguagePackage(language, languageVersion);
 
-  // Collect nix package references (always include bash and coreutils for standard container entry)
-  const defaultPkgs = ['pkgs.bash', 'pkgs.coreutils', langPkg];
-  
+  // Collect nix package references
+  const defaultPkgs = ['pkgs.bashInteractive', 'pkgs.coreutils', 'pkgs.curl', 'pkgs.git', 'pkgs.procps'];
+  if (langPkg && langPkg !== 'pkgs.python3') {
+    defaultPkgs.push(langPkg);
+  }
+
   const additionalPkgs = packages
-    .map(p => p.trim())
+    .map(p => typeof p === 'string' ? p.trim() : (p.name || p.packageName || p.id || ''))
     .filter(Boolean)
     .map(p => (p.startsWith('pkgs.') ? p : `pkgs.${p}`));
 
   // Deduplicate packages
   const allPkgs = Array.from(new Set([...defaultPkgs, ...additionalPkgs]));
-
-  const contentsFormatted = allPkgs.map(p => `          ${p}`).join('\n');
+  const contentsFormatted = allPkgs.map(p => `        ${p}`).join('\n');
 
   return `{
   description = "Dev Spaces OCI Image - ${imageName}";
@@ -61,23 +63,90 @@ export function generateFlake(jobData) {
   outputs = { self, nixpkgs }:
     let
       system = "x86_64-linux";
-      pkgs = nixpkgs.legacyPackages.\${system};
-    in
-    {
-      packages.\${system}.default = pkgs.dockerTools.buildLayeredImage {
-        name = "${imageName}";
-        tag = "latest";
-        contents = [
+      pkgs = import nixpkgs { inherit system; };
+
+      baseImage = pkgs.dockerTools.pullImage {
+        imageName    = "gitpod/openvscode-server";
+        imageDigest  = "sha256:5e7b8750749f282940a799ed59ccd02fac698ef6744f9113ac01c0ef8e76485e";
+        sha256       = "sha256-pDdPceqcO32dYdjxUPbLbJpCZaOFgCy2r/EPTh0Tmxs=";
+        finalImageTag = "latest";
+        os   = "linux";
+        arch = "amd64";
+      };
+
+      pythonEnv = pkgs.python3.withPackages (ps: with ps; [
+        pip
+        setuptools
+        wheel
+        virtualenv
+        ipython
+      ]);
+
+      nixPackages = with pkgs; [
+        pythonEnv
 ${contentsFormatted}
-        ];
-        config = {
-          Cmd = [ "${'${pkgs.bash}'}/bin/bash" ];
-          Env = [
-            "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
-          ];
+      ];
+
+      nixBinPath = pkgs.lib.makeBinPath nixPackages;
+      ovscRoot = "/home/.openvscode-server";
+
+    in {
+      packages.\${system}.default =
+        pkgs.dockerTools.buildLayeredImage {
+          name      = "${imageName}";
+          tag       = "latest";
+          maxLayers = 125;
+
+          fromImage = baseImage;
+
+          contents = nixPackages;
+
+          config = {
+            Entrypoint = [ "\${ovscRoot}/bin/openvscode-server" ];
+
+            Cmd = [
+              "--host"    "0.0.0.0"
+              "--port"    "3000"
+              "--without-connection-token"
+              "--extensions-dir" "/home/workspace/.openvscode-server/extensions"
+              "--user-data-dir"  "/home/workspace/.openvscode-server/data"
+            ];
+
+            ExposedPorts = {
+              "3000/tcp" = {};
+            };
+
+            WorkingDir = "/home/workspace";
+
+            Env = [
+              "OPENVSCODE_SERVER_ROOT=\${ovscRoot}"
+              "HOME=/home/workspace"
+              "SHELL=\${pkgs.bashInteractive}/bin/bash"
+              "PATH=\${nixBinPath}:\${ovscRoot}/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+              "PYTHONPATH=\${pythonEnv}/\${pythonEnv.sitePackages}"
+              "PYTHONDONTWRITEBYTECODE=1"
+              "PYTHONUNBUFFERED=1"
+              "NIX_SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt"
+              "SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt"
+              "CURL_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt"
+              "GIT_SSL_CAPATH=/etc/ssl/certs/"
+              "LANG=C.UTF-8"
+              "LC_ALL=C.UTF-8"
+            ];
+          };
         };
+
+      apps.\${system}.default = {
+        type = "app";
+        program = toString (pkgs.writeShellScript "load-image" ''
+          set -euo pipefail
+          IMAGE=\$(\${pkgs.nix}/bin/nix build .#default --print-out-paths --no-link)
+          echo "Loading \$IMAGE into Docker..."
+          \${\${pkgs.docker}/bin/docker} load < "\$IMAGE"
+        '');
       };
     };
 }
 `;
 }
+

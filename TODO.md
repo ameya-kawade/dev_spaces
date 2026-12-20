@@ -1,0 +1,1 @@
+1. Sidecar proxy container fix security issue what if user access a port that is not exposed or if that port is running some malicious program

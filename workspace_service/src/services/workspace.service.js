@@ -22,7 +22,7 @@ const K8S_NAME_REGEX = /^[a-z0-9]([-a-z0-9]*[a-z0-9])?$/;
 /**
  * Creates a workspace for a user
  */
-export async function createWorkspace(username, workspaceName) {
+export async function createWorkspace(username, workspaceName, config = {}) {
   // Validate request parameters
   if (!username || !K8S_NAME_REGEX.test(username)) {
     const err = new Error('Invalid username. Usernames must contain only lowercase alphanumeric characters or "-", and start/end with alphanumeric.');
@@ -62,7 +62,7 @@ export async function createWorkspace(username, workspaceName) {
 
     // 2. Create Pod
     try {
-      await createPod(podName, pvcName, labelType, namespace);
+      await createPod(podName, pvcName, labelType, namespace, config);
       podCreated = true;
     } catch (err) {
       logger.error(`Workspace Creation: Pod creation failed for workspace "${workspaceName}", cleaning up PVC.`, { workspaceName, username, error: err.message });
@@ -90,7 +90,13 @@ export async function createWorkspace(username, workspaceName) {
       pvName: 'dynamic', // PV is dynamically provisioned by NFS StorageClass
       pvcName,
       namespace,
-      status: 'running'
+      status: 'running',
+      image: config.image || null,
+      cpu: config.cpu || null,
+      memory: config.memory || null,
+      gpu: config.gpu || null,
+      ports: config.ports || [],
+      envVariables: config.envVariables || []
     };
     await createWorkspaceRecord(workspaceInfo);
 
@@ -204,8 +210,16 @@ export async function resumeWorkspace(workspaceName, username) {
   logger.info(`Workspace Resumption: Initiating resume for workspace "${workspaceName}" (user: "${username}")`, { workspaceName, username, pvcName });
 
   try {
-    // 1. Recreate Pod using existing PVC
-    await createPod(podName, pvcName, labelType, namespace);
+    // 1. Recreate Pod using existing PVC and stored workspace config
+    const storedConfig = {
+      image: existing.image || null,
+      cpu: existing.cpu || null,
+      memory: existing.memory || null,
+      gpu: existing.gpu || null,
+      ports: existing.ports ? JSON.parse(existing.ports) : [],
+      envVariables: existing.env_variables ? JSON.parse(existing.env_variables) : []
+    };
+    await createPod(podName, pvcName, labelType, namespace, storedConfig);
     podCreated = true;
 
     // 2. Recreate Service
