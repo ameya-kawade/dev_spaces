@@ -93,13 +93,15 @@ The platform consists of decoupled microservices and background workers:
 ```
 dev_spaces/
 ├── frontend/                 # React 19 + TypeScript + Vite + Tailwind UI
-├── backend/                  # Express.js REST API Gateway & metadata service
+├── backend/                  # Express.js REST API Gateway, metadata service & Dockerfile
 ├── workspace_service/        # Kubernetes Workspace Orchestrator & idle cron
 ├── workspace-proxy/          # In-Pod sidecar reverse proxy & activity tracker
 ├── router-service/           # Central ingress reverse proxy (Redis-backed)
 ├── image_builder/            # Nix flake OCI image build worker (BullMQ)
 ├── package_populate_job/     # Python background job indexing Nix packages
-└── k8s/                      # Kubernetes manifests, MetalLB & Gateway API configs
+├── k8s/                      # Kubernetes manifests, MetalLB & Gateway API configs
+├── docs/architecture/        # Interactive architecture diagram & visual artifacts
+└── local-registry-with-kata.sh # Kind cluster + local registry (:5000) + /dev/kvm setup
 ```
 
 ---
@@ -115,13 +117,13 @@ dev_spaces/
 ---
 
 ### 2. Backend API Gateway (`backend/`)
-* **Technology**: Node.js (ES Modules), Express.js, SQLite3 (`dev_spaces.db`), JWT, bcryptjs, Winston.
+* **Technology**: Node.js (ES Modules), Express.js, SQLite3 (`dev_spaces.db`), JWT, bcryptjs, Winston. Containerized via a multi-stage `node:22-alpine` [Dockerfile](file:///home/ameya/projects/dev_spaces/backend/Dockerfile).
 * **Responsibilities**:
   * **Authentication & Authorization**: User registration, login, password hashing, and JWT token validation.
-  * **Catalog & Template Management**: Manages pre-configured templates (Node.js fullstack, Python data science, Rust microservices) and compute plans.
+  * **Catalog & Template Management**: Manages pre-configured templates (Node.js fullstack, Python data science, Rust microservices, minimal) with default container `image` references (e.g., `localhost:5000/openvscode-python-dev:latest`) and compute plans.
   * **Plan & Package Validation**: Enforces that user-selected compute plans (CPU/RAM/storage) exist in the system and that requested Nix packages are valid entries in `packages.db`.
   * **Devfile / YAML Parser**: Converts between JSON configurations and standard Devfile/Kubernetes YAML format.
-  * **Workspace Orchestration**: Records workspace metadata and lifecycle events, and calls `workspace_service` to execute Kubernetes provisioning and teardown.
+  * **Workspace Orchestration**: Records workspace metadata (including `image`) and lifecycle events, and forwards `image`, `cpu`, `memory`, `gpu`, `ports`, and `envVariables` to `workspace_service` on both custom and template-based workspace creation.
 
 ---
 
@@ -130,9 +132,9 @@ dev_spaces/
 * **Responsibilities**:
   * **Direct Kubernetes API Client**: Dynamically detects execution context (`kc.loadFromCluster()` in-cluster or `kc.loadFromDefault()` locally) to manage resources in the `workspaces` namespace.
   * **Lifecycle Operations**:
-    * **Create (`POST /workspaces`)**: Spawns PersistentVolumeClaim, Service, and dual-container Pod. Verifies Pod is in `Running` status, writes database record, and creates routing entry in Redis.
-    * **Suspend (`POST /workspaces/:name/suspend`)**: Deletes the ephemeral compute resources (`Pod` and `Service`) and removes the Redis key while preserving the `PersistentVolumeClaim`.
-    * **Resume (`POST /workspaces/:name/resume`)**: Re-creates the `Pod` and `Service` bound to the existing PVC, waits for `Running` state, and restores the Redis route.
+    * **Create (`POST /workspaces`)**: Accepts custom container config (`image`, `cpu`, `memory`, `gpu`, `ports`, `envVariables`), spawns PersistentVolumeClaim, Service, and dual-container Pod with those resource/env/port specs applied to the `workspace` container. Verifies Pod is in `Running` status, persists the config in `owned_workspaces`, and creates the routing entry in Redis.
+    * **Suspend (`POST /workspaces/:name/suspend`)**: Deletes the ephemeral compute resources (`Pod` and `Service`) and removes the Redis key while preserving the `PersistentVolumeClaim` and stored workspace configuration.
+    * **Resume (`POST /workspaces/:name/resume`)**: Re-creates the `Pod` and `Service` bound to the existing PVC using the persisted `image`, `cpu`, `memory`, `gpu`, `ports`, and `env_variables`, waits for `Running` state, and restores the Redis route.
     * **Delete (`DELETE /workspaces/:name`)**: Permanently cleans up `Pod`, `Service`, `PVC`, `PV`, Redis route, and database record.
   * **Idle Workspace Reaper (`src/jobs/idle-workspace.job.js`)**: Background cron job (runs every 5 minutes by default) that scans Redis for active workspaces, fetches `/lastactivity` from each pod's sidecar proxy, and automatically triggers `suspendWorkspace` if inactive beyond `WORKSPACE_IDLE_TIMEOUT_MINUTES`.
 
@@ -167,9 +169,10 @@ dev_spaces/
 * **Technology**: Node.js, BullMQ, Redis, Nix (`dockerTools.buildLayeredImage`), SQLite.
 * **Responsibilities**:
   * Asynchronous queue worker processing custom workspace image builds.
-  * Dynamically generates a reproducible `flake.nix` with layered Nix packages on top of `gitpod/openvscode-server`.
-  * Executes unprivileged Nix builds to produce OCI container images without requiring Docker-in-Docker or root privileges.
-  * Pushes images to the internal container registry and sends JWT-authenticated webhook notifications back to the backend on build completion or failure.
+  * Dynamically generates a reproducible `flake.nix` (`src/flakeGenerator.js`) layered on top of `gitpod/openvscode-server`, including a preconfigured Python environment (`pip`, `setuptools`, `wheel`, `virtualenv`, `ipython`), OpenVSCode Server entrypoint/flags/env, and user-selected Nix packages (supports both string and object package entries).
+  * Runs inside a compact Nix image (`gitMinimal`, channel/cache cleanup, `nix-collect-garbage -d`, `nix-store --optimise`) to execute unprivileged Nix builds without requiring Docker-in-Docker or root privileges.
+  * Pushes images to the internal container registry (e.g., `localhost:5000`) and sends JWT-authenticated webhook notifications back to the backend on build completion or failure.
+  * Includes a `docker-compose.yml` that builds `backend-v2` from `../backend`.
 
 ---
 
@@ -276,12 +279,12 @@ stateDiagram-v2
 2. **Backend Gateway (`backend/`)**:
    - Validates that `pandas` and `fastapi` exist in `packages.db`.
    - Validates that the requested plan (`2 vCPU`, `4GiB RAM`, `10GiB Storage`) is valid.
-   - Inserts row into `dev_spaces.db` with status `creating`.
-   - Calls Workspace Manager: `POST http://workspace-manager:3000/workspaces`.
+   - Inserts row into `dev_spaces.db` (including `image`) with status `creating`.
+   - Calls Workspace Manager: `POST http://workspace-manager:3000/workspaces` with `{ username, workspaceName, image, cpu, memory, gpu, ports, envVariables }`.
 3. **Workspace Manager (`workspace_service/`)**:
    - `createPVC('workspace-py-data-pvc', 'workspaces')` $\rightarrow$ Requests 10Gi NFS volume.
-   - `createPod('workspace-py-data-pod', ...)` $\rightarrow$ Starts containers:
-     - `workspace`: `openvscode-python:latest` (mounts `/workspace`).
+   - `createPod('workspace-py-data-pod', ...)` $\rightarrow$ Applies the requested `image`, CPU/memory requests & limits, optional `nvidia.com/gpu` limit, env vars, and exposed ports to the `workspace` container:
+     - `workspace`: e.g. `localhost:5000/openvscode-python-dev:latest` (mounts `/workspace`).
      - `proxy`: `workspace-proxy:latest` (listens on `:8080`).
    - `createService('workspace-py-data', ...)` $\rightarrow$ Maps `:3000` $\rightarrow$ `:8080`.
    - Waits until Pod status is `Running`.
@@ -339,7 +342,7 @@ stateDiagram-v2
 1. The next morning, Alice visits the dashboard and clicks **"Start"**.
 2. **Backend** forwards `POST /workspaces/py-data/resume` to the **Workspace Manager**.
 3. Workspace Manager:
-   - Re-creates Pod `workspace-py-data-pod` mounting the existing `workspace-py-data-pvc`.
+   - Re-creates Pod `workspace-py-data-pod` mounting the existing `workspace-py-data-pvc` and applying the persisted container config (`image`, `cpu`, `memory`, `gpu`, `ports`, `env_variables`).
    - Re-creates Service `workspace-py-data`.
    - Restores Redis key `workspace:py-data`.
 4. Within 3-5 seconds, Alice opens `http://py-data.workspace.local` and all her files, git branches, and workspace state are intact.
@@ -366,7 +369,10 @@ stateDiagram-v2
 - **Kubernetes Cluster** (Minikube, Kind, or K3s)
 - **Redis** running on `localhost:6379`
 
-### 2. Local DNS Configuration
+### 2. Local Kind Cluster & Registry (Optional)
+Run [local-registry-with-kata.sh](file:///home/ameya/projects/dev_spaces/local-registry-with-kata.sh) to provision a local Kind cluster with `/dev/kvm` mounts and a local container registry accessible at `localhost:5000` (used for built OpenVSCode workspace images).
+
+### 3. Local DNS Configuration
 Add wildcard domain mappings to `/etc/hosts` for testing local routing:
 ```text
 127.0.0.1 workspace.local
@@ -377,7 +383,7 @@ Add wildcard domain mappings to `/etc/hosts` for testing local routing:
 127.0.0.1 8000.py-data.workspace.local
 ```
 
-### 3. Running Services
+### 4. Running Services
 
 #### A. Central Ingress Router
 ```bash
